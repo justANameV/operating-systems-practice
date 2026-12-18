@@ -177,6 +177,26 @@ textarea{resize:vertical;line-height:1.7}
 .fill-row .fk.bad{color:var(--red)}
 .link-btn{background:none;border:0;color:var(--accent);font-size:13px;text-decoration:underline;padding:4px 0}
 .link-btn:hover{color:var(--accent2)}
+.clickable{cursor:pointer}
+.bar.clickable:hover{outline:2px solid var(--accent-soft)}
+.btn.danger-text{color:var(--red)}
+.resume-card{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:14px;border-color:var(--accent);background:linear-gradient(135deg,var(--card),var(--accent-soft))}
+.resume-info{flex:1;min-width:200px}
+.resume-title{font-weight:700}
+.resume-sub{font-size:13px;color:var(--text2);margin-top:2px}
+.resume-acts{display:flex;gap:8px}
+.pnav{padding:14px 16px;margin-bottom:13px}
+.pnav-head{display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-size:14px}
+.pnav-slider{display:flex;align-items:center;gap:12px;margin-top:10px;flex-wrap:wrap}
+.pnav-slider input[type=range]{flex:1;min-width:140px;accent-color:var(--accent)}
+.pnav-foot{display:flex;align-items:center;gap:8px;margin-top:12px;flex-wrap:wrap}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;vertical-align:middle;margin-right:2px}
+.dot.ok{background:var(--green)}
+.dot.bad{background:var(--red)}
+.gn.ok{background:var(--green-soft);border-color:var(--green-border);color:var(--green)}
+.gn.bad{background:var(--red-soft);border-color:var(--red-border);color:var(--red)}
+.ref-pending{border-color:var(--amber-border);background:var(--amber-soft)}
+.ref-pending .ref-t{color:var(--amber)}
 
 /* ---------- result / summary ---------- */
 .sum-card{text-align:center;padding:28px 22px}
@@ -279,7 +299,7 @@ textarea{resize:vertical;line-height:1.7}
       <div class="logo">OS</div>
       <div>
         <h1>操作系统原理 · 期末刷题</h1>
-        <div class="sub">370 题 · 320 题带官方答案</div>
+        <div class="sub" id="brandSub">370 题 · 360 题带答案</div>
       </div>
     </div>
     <nav class="nav" id="nav">
@@ -331,7 +351,7 @@ function clone(o){ return o==null?o:JSON.parse(JSON.stringify(o)); }
 function toast(msg){ var el=$('#toast'); el.textContent=msg; el.classList.add('show'); clearTimeout(toast._t); toast._t=setTimeout(function(){ el.classList.remove('show'); }, 2200); }
 
 /* ========================= 状态 ========================= */
-function defaultState(){ return { v:1, theme:'light', rec:{}, wrong:{}, favs:[], mockHistory:[], recentMocks:[], exam:null, prefs:{ timer:true } }; }
+function defaultState(){ return { v:1, theme:'light', rec:{}, wrong:{}, favs:[], mockHistory:[], recentMocks:[], exam:null, practice:null, prefs:{ timer:true } }; }
 function loadState(){
   try{
     var o = JSON.parse(localStorage.getItem(KEY) || 'null');
@@ -343,6 +363,7 @@ function loadState(){
       if(!Array.isArray(st.recentMocks)) st.recentMocks = [];
       if(!st.rec || typeof st.rec !== 'object') st.rec = {};
       if(!st.wrong || typeof st.wrong !== 'object') st.wrong = {};
+      if(!st.practice || typeof st.practice !== 'object' || !Array.isArray(st.practice.list) || !st.practice.list.length) st.practice = null;
       return st;
     }
   }catch(e){}
@@ -352,7 +373,7 @@ function save(){ try{ localStorage.setItem(KEY, JSON.stringify(S)); }catch(e){ t
 var S = loadState();
 
 var VIEW = 'home';
-var PS = null;   // 练习会话（内存）
+var PS = null;   // 当前练习会话（会随 S.practice 持久化）
 var MR = null;   // 模拟考成绩回顾
 var WTab = 'pending';
 var PF = { group:'', asg:'', type:'', kp:'', scope:'all', includeNoAns:true, order:'seq' };
@@ -411,7 +432,7 @@ function keysText(q, keys){
   return (keys||[]).map(function(k){ return k+'. '+optText(q,k); }).join('；');
 }
 function answerText(q){
-  if(!q.hasAnswer) return '（无官方答案）';
+  if(!q.hasAnswer) return '（暂无参考答案）';
   if(q.type==='单选题' || q.type==='多选题') return keysText(q, q.answer.keys||[]);
   if(q.type==='判断题') return q.answer.value;
   if(q.type==='填空题'){
@@ -430,12 +451,13 @@ function metaHtml(q){
     + '<span class="badge '+(TYPE_CLASS[q.type]||'')+'">'+esc(q.type)+'</span>'
     + '<span class="qid">'+esc(q.id)+'</span>'
     + '<span class="asg">'+esc(q.asg)+' · '+esc(q.asgName)+'</span>'
-    + (q.hasAnswer ? '' : '<span class="badge b-warn">无官方答案</span>')
+    + (q.hasAnswer ? '' : '<span class="badge b-warn">'+(q.myAnswerRaw ? '作答参考 · 待批改' : '暂无参考答案')+'</span>')
     + kps + '</div>';
 }
 function refHtml(q){
-  if(!q.hasAnswer) return '<div class="muted-box">本题来自未提交的作业，平台未提供官方答案与解析，请自行对照教材或笔记判断后自评。</div>';
-  return '<div class="ref"><div class="ref-t">参考答案</div><div class="ref-b">'+esc(q.answerRaw)+'</div></div>';
+  if(q.hasAnswer) return '<div class="ref"><div class="ref-t">参考答案</div><div class="ref-b">'+esc(q.answerRaw)+'</div></div>';
+  if(q.myAnswerRaw) return '<div class="ref ref-pending"><div class="ref-t">作答参考（待批改，正确性未知，仅供参考）</div><div class="ref-b">'+esc(q.myAnswerRaw)+'</div></div>';
+  return '<div class="muted-box">本题暂无参考答案，请自行对照教材或笔记判断后自评。</div>';
 }
 function analysisHtml(q){
   if(!q.analysis) return '';
@@ -458,12 +480,37 @@ function applyTheme(){
   $('#themeBtn').textContent = S.theme==='dark' ? '浅色' : '深色';
 }
 function go(view){
-  if(VIEW==='practice' && view!=='practice' && PS && !PS.finished){
-    if(!confirm('练习尚未完成，确定离开吗？当前这次练习的记录不会保留。')) return;
-    PS = null;
-  }
+  S.lastView = view;
+  if(VIEW==='practice' && view!=='practice' && PS && PS.finished) PS = null; // 已完成的总结页离开后不再保留
+  // 中途离开练习不丢进度（S.practice 已实时保存）；回到练习页则恢复
+  if(view==='practice' && PS && !PS.finished){ savePractice(); }
+  if(view==='practice' && !PS && S.practice){ PS = S.practice; PS.lastTick = Date.now(); }
   VIEW = view;
+  if(view!=='practice') save();
   if(view!=='mock') MR = null;
+  renderNav(); render(); window.scrollTo(0,0);
+}
+function practiceTick(){
+  if(PS && PS.lastTick){
+    var now = Date.now();
+    PS.elapsedMs = (PS.elapsedMs||0) + Math.max(0, now - PS.lastTick);
+    PS.lastTick = now;
+  }
+}
+function savePractice(){
+  if(PS && !PS.finished){ practiceTick(); S.practice = PS; }
+  else S.practice = null;
+  save();
+}
+function practiceElapsedSec(){
+  if(!PS) return 0;
+  var ms = PS.elapsedMs || 0;
+  if(!PS.finished && PS.lastTick) ms += Math.max(0, Date.now() - PS.lastTick);
+  return Math.round(ms / 1000);
+}
+function openNewPracticeSetup(){
+  // 进入练习设置页；若已有存档，会在设置页顶部显示「继续上次练习」入口
+  PS = null; MR = null; VIEW = 'practice'; S.lastView = 'practice'; save();
   renderNav(); render(); window.scrollTo(0,0);
 }
 
@@ -493,13 +540,19 @@ function renderHome(){
       + '</div>';
   }).join('');
 
+  var saved = S.practice;
+  var savedAns = saved ? saved.list.filter(function(id){ return !!saved.results[id]; }).length : 0;
+  var answeredN = RAW.meta.answered, pendingN = QS.length - answeredN;
+
   app.innerHTML = ''
   + '<section class="hero">'
   +   '<div class="hero-text">'
   +     '<h2>操作系统原理 · 期末刷题</h2>'
-  +     '<p>题库来自《作业题目与正确答案汇总》共 '+QS.length+' 题，其中 '+RAW.meta.answered+' 题带平台官方答案，'+ (QS.length-RAW.meta.answered) +' 题（A01/A02 未提交作业）仅收录题干、不参与自动判分。</p>'
+  +     '<p>题库来自《作业题目与正确答案汇总》共 '+QS.length+' 题：'+answeredN+' 题带答案（其中 A02 为满分验证的作答答案）'+(pendingN?'，'+pendingN+' 题（A01 待批改）仅有「待批改的作答参考」、不参与自动判分，可对照自评。':'。')+'</p>'
   +     '<div class="hero-cta">'
-  +       '<button class="btn primary lg" data-go="practice">开始练习</button>'
+  +       (saved
+            ? '<button class="btn primary lg" id="homeResumeBtn">继续练习（已答 '+savedAns+' / '+saved.list.length+'）</button><button class="btn lg" id="homeNewBtn">新的练习</button>'
+            : '<button class="btn primary lg" data-go="practice">开始练习</button>')
   +       '<button class="btn lg" data-go="mock">模拟考试</button>'
   +       '<button class="btn lg" data-go="'+(pending?'wrong':'favs')+'">'+(pending?('继续错题（'+pending+'）'):'我的收藏')+'</button>'
   +     '</div>'
@@ -523,11 +576,13 @@ function renderHome(){
   + '</div>';
 
   $$('[data-go]', app).forEach(function(b){ b.onclick = function(){ go(b.dataset.go); }; });
+  if($('#homeResumeBtn')) $('#homeResumeBtn').onclick = function(){ go('practice'); };
+  if($('#homeNewBtn')) $('#homeNewBtn').onclick = function(){ openNewPracticeSetup(); };
   $$('[data-group]', app).forEach(function(b){
     b.onclick = function(){
       var g = GROUPS[+b.dataset.group];
       PF = { group:g, asg:'', type:'', kp:'', scope:'all', includeNoAns:true, order:'seq' };
-      go('practice');
+      openNewPracticeSetup();
     };
   });
 }
@@ -588,10 +643,19 @@ function renderPracticeSetup(){
     return '<option value="'+esc(g)+'">'+esc(g)+'（'+n+' 题）</option>';
   }).join('');
 
-  app.innerHTML = ''
+  var saved = S.practice;
+  var savedAns = saved ? saved.list.filter(function(id){ return !!saved.results[id]; }).length : 0;
+  var resumeHtml = saved ? '<div class="card resume-card">'
+    + '<div class="resume-info"><div class="resume-title">上次练习未完成</div>'
+    + '<div class="resume-sub">'+esc(saved.title||'练习')+' · 已答 '+savedAns+' / '+saved.list.length+' 题 · 开始于 '+fmtDate(saved.startedAt)+'</div></div>'
+    + '<div class="resume-acts"><button class="btn primary" id="resumeSavedBtn">继续练习</button><button class="btn ghost" id="discardSavedBtn">放弃</button></div>'
+    + '</div>' : '';
+  var noAnsCount = QS.filter(function(q){ return !q.hasAnswer; }).length;
+
+  app.innerHTML = resumeHtml + ''
   + '<div class="card">'
   +   '<h2 style="font-size:18px;margin-bottom:4px">练习设置</h2>'
-  +   '<p class="hint">选好范围后开始刷题：客观题选完立即判分并给出解析，主观题对照参考答案自评。</p>'
+  +   '<p class="hint">选好范围后开始刷题：客观题选完立即判分并给出解析，主观题对照参考答案自评。练习中可随时暂存退出，下次接着做。</p>'
   +   '<div class="setup-grid" style="margin-top:16px">'
   +     '<div class="field"><label>章节组</label><select id="pfGroup">'+groupOpts+'</select></div>'
   +     '<div class="field"><label>作业</label><select id="pfAsg">'+asgOptionsHtml('')+'</select></div>'
@@ -600,7 +664,7 @@ function renderPracticeSetup(){
   +     '<div class="field"><label>范围</label><select id="pfScope">'+scopeOpts+'</select></div>'
   +     '<div class="field"><label>出题顺序</label>'
   +       '<div class="seg" id="pfOrder"><button data-o="seq" class="'+(PF.order==='seq'?'on':'')+'">顺序</button><button data-o="rand" class="'+(PF.order==='rand'?'on':'')+'">随机</button></div>'
-  +       '<label class="check-row"><input type="checkbox" id="pfNoAns" '+(PF.includeNoAns?'checked':'')+'> 包含无官方答案的题（A01/A02，共 50 题）</label>'
+  +       '<label class="check-row"><input type="checkbox" id="pfNoAns" '+(PF.includeNoAns?'checked':'')+'> 包含暂无参考答案的题（如 A01 待批改，共 '+noAnsCount+' 题）</label>'
   +     '</div>'
   +   '</div>'
   +   '<div class="setup-foot">'
@@ -643,7 +707,14 @@ function renderPracticeSetup(){
   $('#pfStart').onclick = function(){
     var l = pfList();
     if(!l.length){ toast('没有符合条件的题目'); return; }
+    if(S.practice && !confirm('开始新练习将放弃上次未完成的练习「'+(S.practice.title||'练习')+'」，确定吗？')) return;
+    PS = null; S.practice = null;
     startPractice(l.map(function(q){ return q.id; }), pfTitle(), { shuffle: PF.order==='rand' });
+  };
+  if($('#resumeSavedBtn')) $('#resumeSavedBtn').onclick = function(){ go('practice'); };
+  if($('#discardSavedBtn')) $('#discardSavedBtn').onclick = function(){
+    if(!confirm('确定放弃上次未完成的练习吗？已作答的记录已计入统计，但本次练习进度将不再保留。')) return;
+    S.practice = null; PS = null; save(); renderNav(); render(); toast('已放弃上次练习');
   };
 }
 
@@ -651,9 +722,13 @@ function renderPracticeSetup(){
 function startPractice(ids, title, opts){
   if(!ids || !ids.length){ toast('没有可练的题目'); return; }
   var list = (opts && opts.shuffle) ? shuffle(ids) : ids.slice();
-  PS = { list: list, idx: 0, title: title || '练习', states: {}, results: {}, startedAt: Date.now(), finished: false };
-  VIEW = 'practice';
-  MR = null;
+  PS = {
+    list: list, idx: 0, title: title || '练习', states: {}, results: {},
+    startedAt: Date.now(), elapsedMs: 0, lastTick: Date.now(),
+    finished: false, showCard: false
+  };
+  savePractice();
+  VIEW = 'practice'; MR = null; S.lastView = 'practice'; save();
   renderNav(); render(); window.scrollTo(0,0);
 }
 function getSt(q){
@@ -662,16 +737,57 @@ function getSt(q){
   }
   return PS.states[q.id];
 }
+function jumpPractice(i){
+  if(!PS) return;
+  i = Math.max(0, Math.min(PS.list.length-1, i));
+  if(i===PS.idx) return;
+  PS.idx = i; savePractice(); render(); window.scrollTo(0,0);
+}
+function prevPractice(){ if(PS && PS.idx>0) jumpPractice(PS.idx-1); }
 function nextPractice(){
-  if(PS.idx >= PS.list.length-1){ PS.finished = true; PS.endedAt = Date.now(); }
-  else PS.idx++;
-  render(); window.scrollTo(0,0);
+  if(!PS) return;
+  if(PS.idx >= PS.list.length-1){ askFinishPractice(); }
+  else jumpPractice(PS.idx+1);
+}
+function askFinishPractice(){
+  if(!PS) return;
+  var un = PS.list.filter(function(id){ return !PS.results[id]; }).length;
+  if(un>0 && !confirm('还有 '+un+' 题未作答，确定完成练习吗？未作答的题会记为「未作答」。')) return;
+  finishPractice();
+}
+function finishPractice(){
+  if(!PS) return;
+  practiceTick();
+  PS.finished = true; PS.endedAt = Date.now();
+  S.practice = null; save();
+  renderNav(); render(); window.scrollTo(0,0);
+}
+function exitPracticeToHome(){
+  S.lastView = 'home';
+  if(PS && !PS.finished) savePractice(); else save();
+  VIEW = 'home'; MR = null;
+  renderNav(); render(); window.scrollTo(0,0);
+  toast('练习进度已保存，可随时继续');
+}
+function abandonPractice(){
+  if(!confirm('确定放弃本次练习吗？本次练习未完成的进度会被清除（已作答的判分记录和错题本不受影响）。')) return;
+  S.practice = null; PS = null; save();
+  renderNav(); render(); window.scrollTo(0,0);
+  toast('已放弃本次练习');
+}
+function practiceStats(ps){
+  var c=0, w=0, un=0;
+  (ps.list||[]).forEach(function(id){
+    var r = ps.results ? ps.results[id] : null;
+    if(r==='correct') c++; else if(r==='wrong') w++; else un++;
+  });
+  return { correct:c, wrong:w, unanswered:un, answered:c+w, total:(ps.list||[]).length };
 }
 
 function renderPractice(){
-  if(!PS){ renderPracticeSetup(); return; }
-  if(PS.finished){ renderPracticeSummary(); return; }
-  renderPracticeQuestion();
+  if(PS && !PS.finished){ renderPracticeQuestion(); return; }
+  if(PS && PS.finished){ renderPracticeSummary(); return; }
+  renderPracticeSetup();
 }
 
 function optionsHtml(q, st, mode){
@@ -723,15 +839,17 @@ function selfAreaHtml(q, st){
   var done = st.phase==='done';
   var revealed = st.revealed || done;
   var html = '';
-  var isSubj = !!SUBJ_TYPES[q.type];
   if(!revealed){
-    html += '<div class="act-row"><button class="btn primary" id="revealBtn">'+(q.hasAnswer?'查看参考答案，开始自评':'该题无官方答案 · 开始自评')+'</button>'
-         + (q.hasAnswer?'<span class="hint">简答/算法/论述题先自己想一想再看答案</span>':'')+'</div>';
+    var btnLabel = q.hasAnswer ? '查看参考答案，开始自评' : (q.myAnswerRaw ? '查看作答参考（待批改），开始自评' : '本题暂无参考答案 · 开始自评');
+    var hint = q.hasAnswer ? '<span class="hint">简答/算法/论述题先自己想一想再看答案</span>' : '';
+    html += '<div class="act-row"><button class="btn primary" id="revealBtn">'+btnLabel+'</button>'+hint+'</div>';
     return html;
   }
   html += refHtml(q);
   html += analysisHtml(q);
-  html += '<div class="self-bar"><div class="self-tip">'+(q.hasAnswer?'对照参考答案后如实自评，选「没会」会进入错题本：':'该题无官方答案，请自行判断后自评：')+'</div>'
+  var tip = q.hasAnswer ? '对照参考答案后如实自评，选「没会」会进入错题本：'
+          : (q.myAnswerRaw ? '该题暂无批改结果，请对照「作答参考」自行判断后自评：' : '本题暂无参考答案，请自行判断后自评：');
+  html += '<div class="self-bar"><div class="self-tip">'+tip+'</div>'
        + '<div class="self-btns">'
        + '<button class="btn good-btn '+(done&&st.ok===true?'active':'')+'" id="selfOk">会了</button>'
        + '<button class="btn bad-btn '+(done&&st.ok===false?'active':'')+'" id="selfBad">没会</button>'
@@ -742,6 +860,23 @@ function selfAreaHtml(q, st){
   return html;
 }
 
+function cardPanelHtml(){
+  var idx = PS.idx, n = PS.list.length;
+  var grid = PS.list.map(function(id, i){
+    var r = PS.results[id], cls = 'gn';
+    if(r==='correct') cls += ' ok'; else if(r==='wrong') cls += ' bad';
+    if(i===idx) cls += ' cur';
+    return '<button class="'+cls+'" data-jump="'+i+'">'+(i+1)+'</button>';
+  }).join('');
+  return '<div class="card pnav">'
+    + '<div class="pnav-head"><b>题卡</b><span class="hint">点击题号跳转　<i class="dot ok"></i>答对 / 会了　<i class="dot bad"></i>答错 / 没会　未着色 = 未作答</span></div>'
+    + '<div class="pnav-slider"><span class="hint">快速定位：第 <b id="sliderLabel">'+(idx+1)+'</b> / '+n+' 题</span>'
+    + '<input type="range" id="cardSlider" min="1" max="'+n+'" step="1" value="'+(idx+1)+'"></div>'
+    + '<div class="grid-nav">'+grid+'</div>'
+    + '<div class="pnav-foot"><button class="btn ghost sm" id="finishEarlyBtn">完成并查看结果</button><span class="spacer"></span><button class="btn ghost sm danger-text" id="abandonBtn">放弃本次练习</button></div>'
+    + '</div>';
+}
+
 function renderPracticeQuestion(){
   var app = $('#app');
   var q = QM[PS.list[PS.idx]];
@@ -749,6 +884,7 @@ function renderPracticeQuestion(){
   var mode = gradeMode(q);
   var n = PS.list.length, idx = PS.idx;
   var pct = Math.round(idx / n * 100);
+  var answeredN = PS.list.filter(function(id){ return !!PS.results[id]; }).length;
   var body = '';
 
   if(mode==='fill'){
@@ -776,10 +912,12 @@ function renderPracticeQuestion(){
 
   app.innerHTML = ''
   + '<div class="quiz-top">'
-  +   '<div class="qt-info"><span class="mode-tag" title="'+esc(PS.title)+'">'+esc(PS.title)+'</span><span>第 <b>'+(idx+1)+'</b> / '+n+' 题</span></div>'
-  +   '<div class="bar grow"><i style="width:'+pct+'%"></i></div>'
-  +   '<button class="btn ghost sm" id="quitPractice">退出</button>'
+  +   '<div class="qt-info"><span class="mode-tag" title="'+esc(PS.title)+'">'+esc(PS.title)+'</span><span>第 <b>'+(idx+1)+'</b> / '+n+' 题</span><span class="hint">已答 '+answeredN+'</span></div>'
+  +   '<div class="bar grow clickable" id="barJump" title="点击打开题卡，快速跳题"><i style="width:'+pct+'%"></i></div>'
+  +   '<button class="btn ghost sm" id="cardToggle">'+(PS.showCard?'收起题卡':'题卡')+'</button>'
+  +   '<button class="btn ghost sm" id="exitPractice">暂存退出</button>'
   + '</div>'
+  + (PS.showCard ? cardPanelHtml() : '')
   + '<div class="card qcard">'
   +   metaHtml(q)
   +   '<div class="stem">'+esc(q.stem)+'</div>'
@@ -787,18 +925,29 @@ function renderPracticeQuestion(){
   +   '<div class="qfoot">'
   +     '<button class="btn ghost sm" id="favBtn">'+(fav?'★ 已收藏':'☆ 收藏')+'</button>'
   +     '<div class="foot-right">'
-  +       (done ? '' : '<button class="btn ghost sm" id="skipBtn">跳过</button>')
-  +       (done ? '<button class="btn primary" id="nextBtn">'+(idx===n-1?'完成练习':'下一题')+'</button>' : '')
+  +       (idx>0 ? '<button class="btn" id="prevBtn">上一题</button>' : '')
+  +       (idx===n-1 ? '<button class="btn primary" id="finishBtn">完成练习</button>' : '<button class="btn primary" id="nextBtn">下一题</button>')
   +     '</div>'
   +   '</div>'
   + '</div>';
 
-  $('#quitPractice').onclick = function(){
-    if(confirm('确定退出本次练习吗？当前这次练习的记录不会保留。')){ PS = null; render(); window.scrollTo(0,0); }
-  };
-  $('#favBtn').onclick = function(){ toggleFav(q.id); renderPracticeQuestion(); };
-  if($('#skipBtn')) $('#skipBtn').onclick = function(){ PS.results[q.id] = 'skipped'; nextPractice(); };
+  // 顶部导航 / 题卡
+  $('#exitPractice').onclick = exitPracticeToHome;
+  $('#cardToggle').onclick = function(){ PS.showCard = !PS.showCard; render(); window.scrollTo(0,0); };
+  $('#barJump').onclick = function(){ PS.showCard = true; render(); };
+  if($('#prevBtn')) $('#prevBtn').onclick = prevPractice;
   if($('#nextBtn')) $('#nextBtn').onclick = nextPractice;
+  if($('#finishBtn')) $('#finishBtn').onclick = askFinishPractice;
+  if(PS.showCard){
+    $$('[data-jump]').forEach(function(b){ b.onclick = function(){ jumpPractice(+b.dataset.jump); }; });
+    var slider = $('#cardSlider');
+    slider.oninput = function(){ $('#sliderLabel').textContent = this.value; };
+    slider.onchange = function(){ jumpPractice(+this.value - 1); };
+    $('#finishEarlyBtn').onclick = askFinishPractice;
+    $('#abandonBtn').onclick = abandonPractice;
+  }
+
+  $('#favBtn').onclick = function(){ toggleFav(q.id); renderPracticeQuestion(); };
 
   bindPracticeBody(q, st, mode);
 }
@@ -811,7 +960,7 @@ function regrade(q, st, newOk){
   st.ok = newOk;
   st.phase = 'done';
   PS.results[q.id] = newOk ? 'correct' : 'wrong';
-  save();
+  savePractice();
   renderPracticeQuestion();
 }
 
@@ -819,7 +968,7 @@ function bindPracticeBody(q, st, mode){
   if(mode==='fill'){
     if(st.phase!=='done'){
       $$('.fill-in').forEach(function(inp){
-        inp.oninput = function(){ st.fill[+inp.dataset.i] = inp.value; };
+        inp.oninput = function(){ st.fill[+inp.dataset.i] = inp.value; savePractice(); };
       });
       $('#submitFill').onclick = function(){
         var blanks = q.answer.blanks || [];
@@ -836,6 +985,7 @@ function bindPracticeBody(q, st, mode){
         st.ok = ok; st.phase = 'done';
         PS.results[q.id] = ok ? 'correct' : 'wrong';
         grade(q.id, ok);
+        savePractice();
         renderPracticeQuestion();
       };
     }else{
@@ -853,6 +1003,7 @@ function bindPracticeBody(q, st, mode){
         if(q.type==='多选题'){
           var i = st.multi.indexOf(k);
           if(i>=0) st.multi.splice(i,1); else st.multi.push(k);
+          savePractice();
           var y = window.scrollY; renderPracticeQuestion(); window.scrollTo(0,y);
         }else{
           st.sel = [k];
@@ -861,6 +1012,7 @@ function bindPracticeBody(q, st, mode){
           st.ok = ok; st.phase = 'done';
           PS.results[q.id] = ok ? 'correct' : 'wrong';
           grade(q.id, ok);
+          savePractice();
           renderPracticeQuestion();
         }
       };
@@ -874,21 +1026,23 @@ function bindPracticeBody(q, st, mode){
         st.ok = ok; st.phase = 'done';
         PS.results[q.id] = ok ? 'correct' : 'wrong';
         grade(q.id, ok);
+        savePractice();
         renderPracticeQuestion();
       };
     }
     return;
   }
 
-  // self 模式（主观题 / 无答案客观题）
+  // self 模式（主观题 / 暂未批改的客观题）
   if($('#subjText')){
     var ta = $('#subjText');
-    ta.oninput = function(){ st.text = ta.value; };
+    ta.oninput = function(){ st.text = ta.value; savePractice(); };
   }
   if($('#revealBtn')){
     $('#revealBtn').onclick = function(){
       if(ta) st.text = ta.value;
       st.revealed = true;
+      savePractice();
       renderPracticeQuestion();
     };
   }
@@ -907,6 +1061,7 @@ function bindPracticeBody(q, st, mode){
           st.sel = [k];
         }
         if(ta) st.text = ta.value;
+        savePractice();
         var y = window.scrollY; renderPracticeQuestion(); window.scrollTo(0,y);
       };
     });
@@ -915,13 +1070,12 @@ function bindPracticeBody(q, st, mode){
 function selfChoose(q, st, ok){
   if(st.phase!=='done'){
     if(st.snapshot===null){
-      // 若尚未保存过快照（如没有点「查看参考答案」直接自评：理论上不会发生）
       st.snapshot = snap(q.id);
     }
     st.ok = ok; st.phase = 'done'; st.revealed = true;
     PS.results[q.id] = ok ? 'correct' : 'wrong';
     grade(q.id, ok);
-    save();
+    savePractice();
     renderPracticeQuestion();
   }else if(st.ok !== ok){
     regrade(q, st, ok);
@@ -930,19 +1084,21 @@ function selfChoose(q, st, ok){
 
 function renderPracticeSummary(){
   var app = $('#app');
-  var c=0,w=0,sk=0, wrongIds=[];
+  var st = practiceStats(PS);
+  var c = st.correct, w = st.wrong, un = st.unanswered;
+  var wrongIds = [], unansweredIds = [];
   PS.list.forEach(function(id){
-    var r = PS.results[id];
-    if(r==='correct') c++;
-    else if(r==='wrong'){ w++; wrongIds.push(id); }
-    else sk++;
+    if(PS.results[id]==='wrong') wrongIds.push(id);
+    else if(!PS.results[id]) unansweredIds.push(id);
   });
-  var att = c+w;
+  var att = c + w;
   var acc = att ? Math.round(c/att*100) : 0;
-  var used = Math.max(0, Math.round(((PS.endedAt||Date.now()) - PS.startedAt)/1000));
+  var used = practiceElapsedSec();
   var wrongHtml = wrongIds.slice(0, 12).map(function(id){
     var q = QM[id];
-    return '<div class="wr-item"><div class="wr-meta">'+esc(q.id)+' · '+esc(q.type)+' · '+esc(q.asgName)+(q.hasAnswer?(' · 正确答案：'+esc(q.type==='简答题'||q.type==='算法设计题'||q.type==='论述题'?'见参考答案':answerText(q))):' · 无官方答案')+'</div>'+esc(q.stem.slice(0,110))+(q.stem.length>110?'…':'')+'</div>';
+    return '<div class="wr-item"><div class="wr-meta">'+esc(q.id)+' · '+esc(q.type)+' · '+esc(q.asgName)
+      + (q.hasAnswer ? (' · 正确答案：'+esc(q.type==='简答题'||q.type==='算法设计题'||q.type==='论述题'?'见参考答案':answerText(q))) : (q.myAnswerRaw ? ' · 作答参考见题目（待批改）' : ' · 暂无参考答案'))
+      + '</div>'+esc(q.stem.slice(0,110))+(q.stem.length>110?'…':'')+'</div>';
   }).join('');
   if(wrongIds.length>12) wrongHtml += '<div class="hint" style="margin-top:8px">仅展示前 12 道，完整错题见错题本。</div>';
 
@@ -953,10 +1109,11 @@ function renderPracticeSummary(){
   +   '<div class="sum-grid">'
   +     '<div class="sum-item"><b style="color:var(--green)">'+c+'</b><span>答对 / 自评会了</span></div>'
   +     '<div class="sum-item"><b style="color:var(--red)">'+w+'</b><span>答错 / 自评没会</span></div>'
-  +     '<div class="sum-item"><b class="muted">'+sk+'</b><span>跳过</span></div>'
+  +     '<div class="sum-item"><b class="muted">'+un+'</b><span>未作答</span></div>'
   +   '</div>'
   +   '<div class="sum-actions">'
   +     (wrongIds.length ? '<button class="btn primary" id="redoWrongBtn">重做本次错题（'+wrongIds.length+'）</button>' : '')
+  +     (unansweredIds.length ? '<button class="btn" id="redoUnansweredBtn">重做未作答（'+unansweredIds.length+'）</button>' : '')
   +     '<button class="btn" id="againBtn">再来一组</button>'
   +     '<button class="btn ghost" id="homeBtn">返回首页</button>'
   +   '</div>'
@@ -964,7 +1121,8 @@ function renderPracticeSummary(){
   + '</div>';
 
   if($('#redoWrongBtn')) $('#redoWrongBtn').onclick = function(){ startPractice(wrongIds, '错题重练', {}); };
-  $('#againBtn').onclick = function(){ PS = null; render(); window.scrollTo(0,0); };
+  if($('#redoUnansweredBtn')) $('#redoUnansweredBtn').onclick = function(){ startPractice(unansweredIds, '未作答重练', {}); };
+  $('#againBtn').onclick = function(){ PS = null; S.practice = null; save(); render(); window.scrollTo(0,0); };
   $('#homeBtn').onclick = function(){ PS = null; go('home'); };
 }
 
@@ -1007,7 +1165,7 @@ function renderMockSetup(){
   app.innerHTML = ''
   + '<div class="card">'
   +   '<h2 style="font-size:18px">模拟考试</h2>'
-  +   '<p class="hint" style="margin-top:4px">满分 100 分，只从带官方答案的 320 道题中随机抽取；交卷后客观题自动判分，主观题对照参考答案自评。</p>'
+  +   '<p class="hint" style="margin-top:4px">满分 100 分，只从带参考答案的 '+RAW.meta.answered+' 道题中随机抽取（待批改的题不参与）；交卷后客观题自动判分，主观题对照参考答案自评。</p>'
   +   '<table class="rules-table"><thead><tr><th>题型</th><th>题量 × 分值</th><th>小计</th></tr></thead><tbody>'
   +     '<tr><td>单选题（自动判分）</td><td>'+MOCK_SINGLE+' 题 × 2 分</td><td>'+(MOCK_SINGLE*2)+' 分</td></tr>'
   +     '<tr><td>判断题（自动判分）</td><td>'+MOCK_JUDGE+' 题 × 2 分</td><td>'+(MOCK_JUDGE*2)+' 分</td></tr>'
@@ -1043,7 +1201,7 @@ function mockStart(){
     qids: qids, answers: {}, flags: [], idx: 0, submitted: false,
     objScore: 0, subScores: {}, results: {}
   };
-  save(); MR = null; VIEW = 'mock';
+  S.lastView = 'mock'; save(); MR = null; VIEW = 'mock';
   renderNav(); render(); window.scrollTo(0,0);
 }
 function examAnswerState(q, ex){
@@ -1144,7 +1302,7 @@ function submitExam(auto){
       grade(id, ok);
     }
   });
-  save();
+  S.lastView = 'mock'; save();
   if(auto) toast('考试时间到，已自动交卷');
   if(auto && VIEW!=='mock'){ renderNav(); return; }  // 稍后回到模拟考页时再进入阅卷
   VIEW = 'mock'; MR = null; renderNav(); render(); window.scrollTo(0,0);
@@ -1305,7 +1463,7 @@ function renderWrong(){
         +   '<button class="btn ghost sm" data-rm="'+esc(id)+'">移除</button>'
         + '</div>'
         + '<details><summary>查看答案与解析</summary>'
-        +   (SUBJ_TYPES[q.type] ? refHtml(q) : '<div class="user-ans"><div class="box-t">正确答案</div>'+esc(answerText(q))+'</div>')
+        +   (SUBJ_TYPES[q.type] || !q.hasAnswer ? refHtml(q) : '<div class="user-ans"><div class="box-t">正确答案</div>'+esc(answerText(q))+'</div>')
         +   analysisHtml(q)
         +   (q.kp && q.kp.length ? '<div class="qmeta" style="margin-top:10px">'+q.kp.map(function(k){ return '<span class="kp">'+esc(k)+'</span>'; }).join('')+'</div>' : '')
         + '</details>'
@@ -1336,7 +1494,7 @@ function renderFavs(){
     html += ids.map(function(id){
       var q = QM[id];
       return '<div class="card w-item">'
-        + '<div class="w-meta"><span class="badge '+(TYPE_CLASS[q.type]||'')+'">'+esc(q.type)+'</span><span class="qid">'+esc(q.id)+'</span><span class="asg">'+esc(q.asg)+' · '+esc(q.asgName)+'</span>'+(q.hasAnswer?'':'<span class="badge b-warn">无官方答案</span>')+'</div>'
+        + '<div class="w-meta"><span class="badge '+(TYPE_CLASS[q.type]||'')+'">'+esc(q.type)+'</span><span class="qid">'+esc(q.id)+'</span><span class="asg">'+esc(q.asg)+' · '+esc(q.asgName)+'</span>'+(q.hasAnswer?'':'<span class="badge b-warn">'+(q.myAnswerRaw?'作答参考 · 待批改':'暂无参考答案')+'</span>')+'</div>'
         + '<div class="w-stem">'+esc(q.stem)+'</div>'
         + '<div class="w-actions"><button class="btn primary sm" data-practice="'+esc(id)+'">练这题</button><button class="btn ghost sm" data-unfav="'+esc(id)+'">取消收藏</button></div>'
         + '</div>';
@@ -1447,7 +1605,10 @@ function importProgressFile(file){
       if(!Array.isArray(S.mockHistory)) S.mockHistory=[];
       if(!Array.isArray(S.recentMocks)) S.recentMocks=[];
       if(!S.wrong || typeof S.wrong!=='object') S.wrong={};
-      save(); applyTheme(); PS=null; MR=null; renderNav(); render();
+      if(!S.practice || typeof S.practice!=='object' || !Array.isArray(S.practice.list) || !S.practice.list.length) S.practice=null;
+      PS = S.practice || null; MR = null;
+      if(PS){ PS.lastTick = Date.now(); PS.states = PS.states||{}; PS.results = PS.results||{}; PS.elapsedMs = PS.elapsedMs||0; VIEW='practice'; }
+      save(); applyTheme(); renderNav(); render();
       toast('进度导入成功');
     }catch(e){ toast('导入失败：文件格式不正确'); }
   };
@@ -1458,6 +1619,15 @@ function importProgressFile(file){
 /* ========================= 初始化 ========================= */
 function init(){
   applyTheme();
+  var subEl = $('#brandSub');
+  if(subEl) subEl.textContent = RAW.meta.total + ' 题 · ' + RAW.meta.answered + ' 题带答案' + (RAW.meta.pending ? ' · ' + RAW.meta.pending + ' 题待批改' : '');
+  // 上次是在练习页且练习未完成：打开页面直接回到练习现场继续
+  if(S.practice && S.lastView==='practice' && !S.practice.finished && Array.isArray(S.practice.list) && S.practice.list.length){
+    PS = S.practice;
+    PS.states = PS.states || {}; PS.results = PS.results || {};
+    PS.elapsedMs = PS.elapsedMs || 0; PS.lastTick = Date.now();
+    VIEW = 'practice';
+  }
   $$('#nav [data-view]').forEach(function(b){
     b.onclick = function(){ go(b.dataset.view); };
   });

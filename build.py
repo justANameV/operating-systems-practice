@@ -15,7 +15,7 @@ from collections import Counter, OrderedDict
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
-DEFAULT_SOURCE = Path(r"D:/Files/obsidianStorage/学习库/学业/期末考试/操作系统原理_作业题目与正确答案汇总.md")
+DEFAULT_SOURCE = ROOT / "data" / "题库汇总.md"  # 默认源文件；也可通过命令行参数指定
 TEMPLATE = ROOT / "template.html"
 OUT_HTML = ROOT / "index.html"
 OUT_JSON = ROOT / "data" / "questions.json"
@@ -23,7 +23,7 @@ OUT_JSON = ROOT / "data" / "questions.json"
 SUBJECTIVE_TYPES = {"简答题", "算法设计题", "论述题", "填空题"}
 OBJECTIVE_TYPES = {"单选题", "多选题", "判断题"}
 
-FIELD_RE = re.compile(r"^\*\*(题干|选项|正确答案|解析)\*\*\s*$")
+FIELD_RE = re.compile(r"^\*\*(题干|选项|正确答案|解析|我的答案[^*]*)\*\*\s*$")
 KP_RE = re.compile(r"^\*\*知识点\*\*\s*[:：]\s*(.*)$")
 OPTION_RE = re.compile(r"^-\s*`([A-Z])`\s*(.*)$")
 Q_HEAD_RE = re.compile(r"^([A-Z]\d+-Q\d+)\s*·\s*(.+?)\s*$")
@@ -53,7 +53,10 @@ def parse_fields(block: str):
         if m:
             if current:
                 sections[current] = clean("\n".join(buf))
-            current = m.group(1)
+            key = m.group(1)
+            if key.startswith("我的答案"):
+                key = "我的答案"
+            current = key
             buf = []
         elif kp:
             if current:
@@ -111,6 +114,15 @@ def parse_answer(qtype: str, raw: str):
 
 def parse(source: Path):
     text = source.read_text(encoding="utf-8-sig").replace("\r\n", "\n")
+
+    # 读取 YAML 风格 front matter（用于校验题量/答案数）
+    fm = {}
+    mfm = re.match(r"^---\n(.*?)\n---", text, re.S)
+    if mfm:
+        for line in mfm.group(1).split("\n"):
+            kv = re.match(r"^([\w]+):\s*(.*)$", line)
+            if kv:
+                fm[kv.group(1)] = kv.group(2).strip()
 
     lines = text.split("\n")
 
@@ -177,6 +189,7 @@ def parse(source: Path):
     flush_q()
 
     result = []
+    errors = []
     for item in ordered:
         qid, qtype, group, asg_id = item["id"], item["type"], item["group"], item["asg"]
         block = item["body"]
@@ -188,7 +201,13 @@ def parse(source: Path):
             if mo:
                 options.append({"key": mo.group(1), "text": mo.group(2).strip()})
         raw_answer = sec.get("正确答案", "").strip()
-        has_answer, ans = parse_answer(qtype, raw_answer)
+        my_raw = sec.get("我的答案", "").strip()
+        has_answer, ans = False, None
+        if raw_answer:
+            try:
+                has_answer, ans = parse_answer(qtype, raw_answer)
+            except ValueError as e:
+                errors.append(f"{qid} {e}")
         kp_raw = sec.get("知识点", "")
         kps = [k.strip() for k in re.split(r"[、，,]", kp_raw) if k.strip()]
         a = assignments.get(asg_id, {})
@@ -202,23 +221,42 @@ def parse(source: Path):
             "stem": stem,
             "options": options,
             "hasAnswer": has_answer,
-            "answerRaw": raw_answer,
+            "answerRaw": raw_answer if has_answer else "",
             "answer": ans,
+            "myAnswerRaw": my_raw,
             "analysis": sec.get("解析", "").strip(),
             "kp": kps,
         })
 
     # ---------- 校验 ----------
-    errors = []
     counts = Counter(q["type"] for q in result)
-    expected = Counter({"单选题": 312, "判断题": 18, "多选题": 4, "填空题": 1, "简答题": 29, "算法设计题": 5, "论述题": 1})
-    if len(result) != 370:
-        errors.append(f"总题数 {len(result)} != 370")
-    if counts != expected:
-        errors.append(f"题型分布异常: {dict(counts)}")
+    known_types = set(OBJECTIVE_TYPES) | {"填空题", "简答题", "算法设计题", "论述题"}
+    if len(result) == 0:
+        errors.append("未解析到任何题目")
+    for t in counts:
+        if t not in known_types:
+            errors.append(f"存在未知题型: {t}")
+
+    # 与源文件 front matter 声明的数量核对（源文件更新后自动跟随）
+    def fm_int(*keys):
+        for k in keys:
+            v = fm.get(k, "")
+            if v.isdigit():
+                return int(v)
+        return None
+
     answered = sum(1 for q in result if q["hasAnswer"])
-    if answered != 320:
-        errors.append(f"有答案题数 {answered} != 320")
+    pending = len(result) - answered
+    total_expected = fm_int("questions_total")
+    if total_expected is not None and len(result) != total_expected:
+        errors.append(f"总题数 {len(result)} != 源文件声明 {total_expected}")
+    verified_expected = fm_int("questions_with_verified_answer", "questions_with_official_answer")
+    if verified_expected is not None and answered != verified_expected:
+        errors.append(f"有答案题数 {answered} != 源文件声明 {verified_expected}")
+    pending_expected = fm_int("questions_pending_grading")
+    if pending_expected is not None and pending != pending_expected:
+        errors.append(f"待批改/无答案题数 {pending} != 源文件声明 {pending_expected}")
+
     for q in result:
         if not q["stem"]:
             errors.append(f"{q['id']} 缺题干")
@@ -240,19 +278,18 @@ def parse(source: Path):
         elif q["type"] == "填空题" and q["hasAnswer"]:
             if len(q["answer"]["blanks"]) < 1 or any(not b["alts"] for b in q["answer"]["blanks"]):
                 errors.append(f"{q['id']} 填空答案异常")
-        if q["type"] not in counts:
-            errors.append(f"{q['id']} 未知题型 {q['type']}")
         if not q["group"] or not q["asg"]:
             errors.append(f"{q['id']} 缺章节/作业归属")
 
     report = {
         "total": len(result),
         "answered": answered,
-        "unanswered": len(result) - answered,
+        "unanswered": pending,
         "types": dict(counts),
         "groups": {g: sum(1 for q in result if q["group"] == g) for g in groups},
         "assignments": {a: sum(1 for q in result if q["asg"] == a) for a in assignments},
-        "noAnswerIds": [q["id"] for q in result if not q["hasAnswer"]][:60],
+        "pendingIds": [q["id"] for q in result if not q["hasAnswer"]][:20],
+        "frontMatter": {k: fm.get(k) for k in ("questions_total", "questions_with_verified_answer", "questions_pending_grading")},
     }
 
     data = {
@@ -261,6 +298,7 @@ def parse(source: Path):
             "source": source.name,
             "total": len(result),
             "answered": answered,
+            "pending": pending,
         },
         "groups": groups,
         "assignments": list(assignments.values()),
