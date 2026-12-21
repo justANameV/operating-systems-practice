@@ -79,6 +79,8 @@ python build.py "path/to/题库汇总.md"     # 或直接指定 Markdown 源文�
 | `template.html` | 页面模板，包含全部样式与交互逻辑；`__QUESTIONS_JSON__` 为题库数据占位符 |
 | `build.py` | 解析 Markdown 题库 → 校验 → 注入模板生成 `index.html` |
 | `data/questions.json` | 解析后的题库 JSON，便于复用或二次开发 |
+| `AGENTS.md` | 面向 agent 的项目入口：目录地图、命令、铁律与改动速查 |
+| `docs/` | 开发者文档：架构、数据模型、开发指南（见下） |
 | `README.md` | 项目说明 |
 
 ## 技术说明
@@ -86,6 +88,15 @@ python build.py "path/to/题库汇总.md"     # 或直接指定 Markdown 源文�
 - 纯前端单页应用，原生 JavaScript + CSS，无框架、无构建依赖、无后端。
 - 题库 JSON 内嵌在 `index.html` 中，离线可用、部署简单。
 - 用户进度保存在浏览器 `localStorage`（键名 `os_quiz_state_v1`），包含练习存档、作答统计、错题本、收藏、模拟考记录与偏好设置；清除浏览器站点数据会同时清空进度，重要进度建议先导出 JSON。
+
+## 开发者文档
+
+面向需要理解实现、参与维护或二次开发的开发者 / agent：
+
+- [`AGENTS.md`](AGENTS.md)：agent 入口——目录与真相来源、常用命令、修改铁律、高频改动速查、完成前检查清单
+- [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md)：总体架构、数据流、运行状态与视图路由、练习/模拟考流程、判分快照机制、模块分区与全部函数索引
+- [`docs/DATA_MODEL.md`](docs/DATA_MODEL.md)：源 Markdown 解析规则、题库 JSON schema、localStorage 状态 schema、进度导入导出格式与约束
+- [`docs/DEV_GUIDE.md`](docs/DEV_GUIDE.md)：构建与验证、人工验收清单、常见改动 playbook、DOM/CSS 钩子、已知坑
 
 ## 声明
 
