@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>刷题框架</title>
+<style>
+__APP_CSS__
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap top-inner">
+    <div class="brand" id="brandHome" title="返回首页">
+      <div class="logo" id="brandLogo">Q</div>
+      <div class="brand-text">
+        <h1 id="brandTitle">刷题框架</h1>
+        <div class="sub" id="brandSub">正在加载题库…</div>
+      </div>
+    </div>
+    <nav class="nav" id="nav">
+      <button data-view="home">首页</button>
+      <button data-view="practice">练习</button>
+      <button data-view="mock">模拟考</button>
+      <button data-view="wrong">错题本</button>
+      <button data-view="favs">收藏</button>
+      <button data-view="stats">统计</button>
+      <button data-view="banks">题库</button>
+    </nav>
+    <div class="tools">
+      <button class="btn sm" id="themeBtn">深色</button>
+      <button class="btn sm" id="exportBtn">导出进度</button>
+      <button class="btn sm" id="importBtn">导入进度</button>
+      <input type="file" id="importFile" accept=".json,application/json" hidden>
+    </div>
+  </div>
+</header>
+<main><div class="wrap" id="app"></div></main>
+<div class="toast" id="toast"></div>
+<div class="img-lightbox" id="imgLightbox" hidden role="dialog" aria-modal="true" aria-label="图片放大预览">
+  <button class="img-lightbox-close" id="imgLightboxClose" aria-label="关闭预览">×</button>
+  <img id="imgLightboxImg" alt="">
+  <div class="img-lightbox-cap" id="imgLightboxCap"></div>
+</div>
+<script id="banks-data" type="application/json">__BANKS_JSON__</script>
+<script>
+__APP_JS__
+</script>
+</body>
+</html>

@@ -1,0 +1,111 @@
+{
+  "meta": {
+    "title": "计算机网络 · 示例题库",
+    "source": "example-minimal",
+    "total": 6,
+    "answered": 6,
+    "pending": 0
+  },
+  "groups": [
+    "第1章 体系结构",
+    "第2章 传输层与应用层"
+  ],
+  "assignments": [],
+  "questions": [
+    {
+      "id": "CN-001",
+      "group": "第1章 体系结构",
+      "type": "单选题",
+      "stem": "TCP/IP 参考模型中，负责端到端可靠传输的是哪一层？",
+      "options": [
+        { "key": "A", "text": "网络接口层" },
+        { "key": "B", "text": "网际层" },
+        { "key": "C", "text": "传输层" },
+        { "key": "D", "text": "应用层" }
+      ],
+      "hasAnswer": true,
+      "answerRaw": "C:传输层;",
+      "answer": { "keys": ["C"], "texts": ["传输层"] },
+      "analysis": "传输层通过 TCP 提供面向连接的可靠字节流服务。",
+      "kp": ["TCP/IP模型"]
+    },
+    {
+      "id": "CN-002",
+      "group": "第1章 体系结构",
+      "type": "判断题",
+      "stem": "OSI 参考模型共有七层。",
+      "options": [
+        { "key": "A", "text": "对" },
+        { "key": "B", "text": "错" }
+      ],
+      "hasAnswer": true,
+      "answerRaw": "对",
+      "answer": { "value": "对" },
+      "analysis": "物理、数据链路、网络、传输、会话、表示、应用共七层。",
+      "kp": ["OSI模型"]
+    },
+    {
+      "id": "CN-003",
+      "group": "第1章 体系结构",
+      "type": "单选题",
+      "stem": "HTTP 默认使用的 TCP 端口号是？",
+      "options": [
+        { "key": "A", "text": "21" },
+        { "key": "B", "text": "22" },
+        { "key": "C", "text": "80" },
+        { "key": "D", "text": "443" }
+      ],
+      "hasAnswer": true,
+      "answerRaw": "C:80;",
+      "answer": { "keys": ["C"], "texts": ["80"] },
+      "analysis": "HTTP 默认端口为 80，HTTPS 默认端口为 443。",
+      "kp": ["HTTP"]
+    },
+    {
+      "id": "CN-004",
+      "group": "第2章 传输层与应用层",
+      "type": "多选题",
+      "stem": "下列属于 TCP 保证可靠性机制的有？",
+      "options": [
+        { "key": "A", "text": "序列号与确认应答" },
+        { "key": "B", "text": "超时重传" },
+        { "key": "C", "text": "滑动窗口" },
+        { "key": "D", "text": "广播风暴" }
+      ],
+      "hasAnswer": true,
+      "answerRaw": "ABC:序列号与确认应答; 超时重传; 滑动窗口;",
+      "answer": { "keys": ["A", "B", "C"], "texts": ["序列号与确认应答", "超时重传", "滑动窗口"] },
+      "analysis": "TCP 使用序列号、ACK、超时重传、滑动窗口及拥塞控制等机制。",
+      "kp": ["TCP可靠传输"]
+    },
+    {
+      "id": "CN-005",
+      "group": "第2章 传输层与应用层",
+      "type": "填空题",
+      "stem": "TCP 建立连接需要经历（1）次握手，释放连接需要经历（2）次挥手。",
+      "options": [],
+      "hasAnswer": true,
+      "answerRaw": "(1) 3;三\n(2) 4;四",
+      "answer": {
+        "blanks": [
+          { "no": 1, "alts": ["3", "三"] },
+          { "no": 2, "alts": ["4", "四"] }
+        ]
+      },
+      "analysis": "三次握手建立连接，四次挥手释放连接。",
+      "kp": ["TCP连接管理"]
+    },
+    {
+      "id": "CN-006",
+      "group": "第2章 传输层与应用层",
+      "type": "简答题",
+      "stem": "简述 TCP 与 UDP 的主要区别。",
+      "options": [],
+      "hasAnswer": true,
+      "answerRaw": "TCP 面向连接、可靠传输、面向字节流、有流量与拥塞控制；UDP 无连接、尽最大努力交付、面向报文、开销小、实时性好。",
+      "answer": { "text": "TCP 面向连接、可靠传输、面向字节流、有流量与拥塞控制；UDP 无连接、尽最大努力交付、面向报文、开销小、实时性好。" },
+      "analysis": "",
+      "kp": ["TCP与UDP"]
+    }
+  ]
+}

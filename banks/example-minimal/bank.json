@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "example-minimal",
+  "title": "计算机网络 · 示例题库",
+  "shortName": "计网示例",
+  "logo": "CN",
+  "storageKey": "quiz_state_example_minimal_v1",
+  "theme": {
+    "accent": "#0f766e",
+    "accent2": "#0d9488",
+    "accentDark": "#2dd4bf",
+    "accent2Dark": "#5eead4"
+  },
+  "description": "这是一个极简示例题库，共 {total} 题（{answered} 题带答案），用于演示多题库切换、自定义配色、图片显示与模拟考配置。",
+  "labels": {
+    "group": "章节",
+    "assignment": "练习集",
+    "pendingHint": "含暂无参考答案的题"
+  },
+  "tips": {
+    "title": "使用说明",
+    "subtitle": "示例配置",
+    "items": [
+      "复制 banks/example-minimal/ 目录或下载 JSON 模板即可制作自己的新题库。",
+      "支持单选、多选、判断、填空、简答等题型，以及内嵌 base64 或 assets/ 目录配图。"
+    ]
+  },
+  "types": {
+    "order": ["单选题", "多选题", "判断题", "填空题", "简答题"],
+    "subjective": ["简答题"],
+    "classes": {
+      "单选题": "b-single",
+      "多选题": "b-multi",
+      "判断题": "b-judge",
+      "填空题": "b-fill",
+      "简答题": "b-short"
+    }
+  },
+  "mock": {
+    "enabled": true,
+    "minutes": 15,
+    "recentAvoidCount": 1,
+    "recentWeight": 0.5,
+    "historyLimit": 20,
+    "setupHistoryLimit": 5,
+    "statsHistoryLimit": 5,
+    "sections": [
+      {
+        "id": "single",
+        "label": "单选题（自动判分）",
+        "match": { "types": ["单选题"] },
+        "mode": "auto",
+        "count": 2,
+        "points": 5
+      },
+      {
+        "id": "judge",
+        "label": "判断题（自动判分）",
+        "match": { "types": ["判断题"] },
+        "mode": "auto",
+        "count": 1,
+        "points": 5
+      },
+      {
+        "id": "subj",
+        "label": "简答题（自评）",
+        "match": { "subjective": true },
+        "mode": "self",
+        "count": 1,
+        "points": 5,
+        "passScore": 3
+      }
+    ]
+  }
+}

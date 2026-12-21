@@ -1,0 +1,4 @@
+__pycache__/
+*.py[cod]
+tests/_tmp_*
+tests/_app_syntax_check.js

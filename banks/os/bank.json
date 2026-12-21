@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "id": "os",
+  "title": "操作系统原理 · 期末刷题",
+  "shortName": "操作系统",
+  "logo": "OS",
+  "storageKey": "os_quiz_state_v1",
+  "legacyApps": ["os-exam-quiz"],
+  "theme": {
+    "accent": "#2563eb",
+    "accent2": "#1d4ed8",
+    "accentDark": "#5b9bff",
+    "accent2Dark": "#7db0ff"
+  },
+  "description": "题库来自课程作业汇总，共 {total} 题，其中 {answered} 题带已验证答案，支持自动判分与对照自评。",
+  "labels": {
+    "group": "章节组",
+    "assignment": "作业",
+    "pendingHint": "含待批改 / 暂无参考答案的题"
+  },
+  "tips": {
+    "title": "期末题型提醒",
+    "subtitle": "摘自《期末重点整理》",
+    "items": [
+      "题型：选择题、填空/判断题、简答题、综合题（综合题约 10 分一题）。",
+      "综合题出处：第3章 处理机调度（调度序列/周转时间）；第4章 同步伪代码 + 银行家算法（2 题）；第6章 页面置换算法；第7章 磁盘调度。",
+      "第8、9章不出综合题，最多简答与小题；第1章以基本概念小题为主。"
+    ]
+  },
+  "types": {
+    "order": ["单选题", "多选题", "判断题", "填空题", "简答题", "算法设计题", "论述题"],
+    "subjective": ["简答题", "算法设计题", "论述题"],
+    "classes": {
+      "单选题": "b-single",
+      "多选题": "b-multi",
+      "判断题": "b-judge",
+      "填空题": "b-fill",
+      "简答题": "b-short",
+      "算法设计题": "b-algo",
+      "论述题": "b-essay"
+    }
+  },
+  "mock": {
+    "enabled": true,
+    "minutes": 120,
+    "recentAvoidCount": 2,
+    "recentWeight": 0.25,
+    "historyLimit": 50,
+    "setupHistoryLimit": 8,
+    "statsHistoryLimit": 10,
+    "sections": [
+      {
+        "id": "single",
+        "label": "单选题（自动判分）",
+        "match": { "types": ["单选题"] },
+        "mode": "auto",
+        "count": 20,
+        "points": 2
+      },
+      {
+        "id": "judge",
+        "label": "判断题（自动判分）",
+        "match": { "types": ["判断题"] },
+        "mode": "auto",
+        "count": 5,
+        "points": 2
+      },
+      {
+        "id": "subj",
+        "label": "主观题（简答/算法设计/论述，交卷后自评）",
+        "match": { "subjective": true },
+        "mode": "self",
+        "count": 5,
+        "points": 10,
+        "passScore": 6
+      }
+    ]
+  }
+}
