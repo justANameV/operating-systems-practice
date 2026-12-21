@@ -36,7 +36,8 @@
 │   ├── css/                         # tokens / base / views / quiz / mock / responsive
 │   └── js/                          # 00-utils.js ~ 99-app.js，按文件名顺序打包进单一 IIFE
 ├── tools/parsers/
-│   └── os_md.py                     # 操作系统汇总 Markdown 解析器（含配图重写为 asset:<name>）
+│   ├── md_to_bank.py                # 通用固定模板 Markdown 解析器（任意课程、含配图重写为 asset:<name>）
+│   └── os_md.py                     # 操作系统预设封装（调用 md_to_bank.py，要求归属 [Axx] 作业）
 ├── tests/
 │   ├── test_build.py                # Python unittest：校验器、打包、MD 解析与图片重写
 │   └── test_core.js                 # Node node:test：通过 node:vm 测试真实源码与 index.html 语法
@@ -61,8 +62,9 @@ python build.py --all                    # banks/ 下除 example-* 外全部
 python build.py --include-example        # 附带 example-minimal 预览多题库切换
 python build.py --out path/to/out.html   # 指定输出文件
 
-# 3. 从源 Markdown 更新操作系统题库与配图，再打包
+# 3. 从固定模板 Markdown 更新任意题库与配图，再打包（首次自动生成 bank.json）
 python build.py --from-md "path/to/汇总.md" --bank os
+python build.py --from-md "path/to/cn.md" --bank cn --all
 
 # 4. 仅校验 / 导出含 base64 配图的独立 JSON BankBundle
 python build.py --validate banks/os/questions.json --config banks/os/bank.json

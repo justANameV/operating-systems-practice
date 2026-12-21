@@ -62,8 +62,9 @@ python build.py
 python build.py --banks os,mybank
 python build.py --include-example
 
-# 从 OS 汇总 Markdown 更新题库与配图后打包
+# 从固定模板 Markdown 更新任意题库与配图后打包（新题库首次自动生成 bank.json）
 python build.py --from-md "path/to/作业题目与正确答案汇总.md" --bank os
+python build.py --from-md "path/to/cn.md" --bank cn --all
 
 # 导出含 base64 配图的独立 BankBundle JSON（可直接拖入浏览器导入）
 python build.py --export-bundle os --out os-bundle.json

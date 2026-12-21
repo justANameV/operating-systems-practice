@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "english",
+  "title": "英语",
+  "shortName": "英语",
+  "logo": "EN",
+  "storageKey": "quiz_state_english_v1",
+  "theme": {
+    "accent": "#0f766e",
+    "accent2": "#0d9488",
+    "accentDark": "#2dd4bf",
+    "accent2Dark": "#5eead4"
+  },
+  "description": "共 {total} 题，其中 {answered} 题带参考答案。",
+  "labels": {
+    "group": "章节",
+    "assignment": "练习集",
+    "pendingHint": "含待批改 / 暂无参考答案的题"
+  },
+  "types": {
+    "order": [
+      "单选题",
+      "多选题",
+      "判断题",
+      "填空题",
+      "简答题",
+      "算法设计题",
+      "论述题"
+    ],
+    "subjective": [
+      "简答题",
+      "算法设计题",
+      "论述题"
+    ],
+    "classes": {
+      "单选题": "b-single",
+      "多选题": "b-multi",
+      "判断题": "b-judge",
+      "填空题": "b-fill",
+      "简答题": "b-short",
+      "算法设计题": "b-algo",
+      "论述题": "b-essay"
+    }
+  },
+  "mock": {
+    "enabled": true,
+    "minutes": 60,
+    "recentAvoidCount": 2,
+    "recentWeight": 0.25,
+    "historyLimit": 50,
+    "setupHistoryLimit": 8,
+    "statsHistoryLimit": 10,
+    "sections": [
+      {
+        "id": "single",
+        "label": "单选题（自动判分）",
+        "match": {
+          "types": [
+            "单选题"
+          ]
+        },
+        "mode": "auto",
+        "count": 20,
+        "points": 2
+      },
+      {
+        "id": "judge",
+        "label": "判断题（自动判分）",
+        "match": {
+          "types": [
+            "判断题"
+          ]
+        },
+        "mode": "auto",
+        "count": 5,
+        "points": 2
+      },
+      {
+        "id": "subj",
+        "label": "主观题（交卷后自评）",
+        "match": {
+          "subjective": true
+        },
+        "mode": "self",
+        "count": 5,
+        "points": 10,
+        "passScore": 6
+      }
+    ]
+  }
+}

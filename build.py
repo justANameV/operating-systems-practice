@@ -291,11 +291,11 @@ def discover_banks(args) -> list:
 
 
 def run_from_md(md_path: Path, bank_id: str):
-    if bank_id != "os":
-        print(f"[x] 当前 --from-md 仅内置操作系统解析器 (bank=os)，收到: {bank_id}")
+    if not BANK_ID_RE.match(bank_id or ""):
+        print(f"[x] 非法题库 ID: {bank_id!r}")
         sys.exit(1)
     sys.path.insert(0, str(ROOT / "tools" / "parsers"))
-    import os_md  # noqa: E402
+    import md_to_bank  # noqa: E402
 
     if not md_path.exists():
         print(f"[x] 找不到源文件: {md_path}")
@@ -303,7 +303,11 @@ def run_from_md(md_path: Path, bank_id: str):
     bank_dir = BANKS_DIR / bank_id
     out_json = bank_dir / "questions.json"
     assets_dir = bank_dir / "assets"
-    data, collected, report, errors = os_md.parse(md_path, assets_dir=assets_dir)
+    if bank_id == "os":
+        import os_md  # noqa: E402
+        data, collected, report, errors = os_md.parse(md_path, assets_dir=assets_dir)
+    else:
+        data, collected, report, errors = md_to_bank.parse(md_path, assets_dir=assets_dir, require_asg=False)
     print(json.dumps(report, ensure_ascii=False, indent=2))
     if errors:
         print("\n[x] Markdown 校验未通过:")
@@ -312,7 +316,12 @@ def run_from_md(md_path: Path, bank_id: str):
         sys.exit(2)
     out_json.parent.mkdir(parents=True, exist_ok=True)
     out_json.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
-    os_md.copy_assets(collected, assets_dir)
+    md_to_bank.copy_assets(collected, assets_dir)
+    cfg_path = bank_dir / "bank.json"
+    if not cfg_path.exists():
+        cfg = md_to_bank.default_bank_json(bank_id, data["meta"]["title"])
+        cfg_path.write_text(json.dumps(cfg, ensure_ascii=False, indent=2), encoding="utf-8")
+        print(f"[ok] 已生成默认配置: {cfg_path}")
     print(f"[ok] 已更新题库: {out_json}（配图 {len(collected)} 张）")
 
 

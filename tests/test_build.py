@@ -9,6 +9,7 @@ sys.path.insert(0, str(ROOT))
 sys.path.insert(0, str(ROOT / "tools" / "parsers"))
 
 import build  # noqa: E402
+import md_to_bank  # noqa: E402
 import os_md  # noqa: E402
 
 
@@ -141,6 +142,67 @@ class TestBuildAndValidator(unittest.TestCase):
             self.assertIn("分隔线后的正文", q["stem"])
             self.assertIn("![图1](asset:fig1.png)", q["stem"])
             self.assertIn("fig1.png", collected)
+
+    def test_md_to_bank_generic_course_and_shorthand_answers(self):
+        with tempfile.TemporaryDirectory() as td:
+            d = Path(td)
+            (d / "assets").mkdir()
+            (d / "assets" / "net1.png").write_bytes(b"\x89PNG\r\n\x1a\n")
+            md = d / "cn.md"
+            md.write_text(
+                "---\n"
+                "title: 计算机网络复习\n"
+                "---\n\n"
+                "## 目录说明\n\n"
+                "这段不是题目，不应进入 groups。\n\n"
+                "## TCP/IP 协议栈\n\n"
+                "#### CN-01 · 单选题\n\n"
+                "**题干**\n\n"
+                "HTTP 默认端口是？![图](assets/net1.png)\n\n"
+                "**选项**\n\n"
+                "- A. 21\n"
+                "- B. 80\n"
+                "- C. 443\n\n"
+                "**正确答案**\n\n"
+                "B\n\n"
+                "**知识点**: HTTP、端口\n\n"
+                "#### CN-02 · 多选题\n\n"
+                "**题干**\n\n"
+                "属于传输层协议的有？\n\n"
+                "**选项**\n\n"
+                "- `A` TCP\n"
+                "- `B` UDP\n"
+                "- `C` IP\n\n"
+                "**正确答案**\n\n"
+                "AB\n\n"
+                "#### CN-03 · 判断题\n\n"
+                "**题干**\n\n"
+                "IP 是无连接协议。\n\n"
+                "**正确答案**\n\n"
+                "T\n\n"
+                "#### CN-04 · 填空题\n\n"
+                "**题干**\n\n"
+                "建立连接需要（）次握手。\n\n"
+                "**正确答案**\n\n"
+                "3;三\n",
+                encoding="utf-8",
+            )
+            data, collected, report, errors = md_to_bank.parse(md)
+            self.assertEqual(errors, [])
+            self.assertEqual(data["meta"]["title"], "计算机网络复习")
+            self.assertEqual(data["groups"], ["TCP/IP 协议栈"])
+            self.assertEqual(report["total"], 4)
+            self.assertEqual(report["images"], 1)
+            self.assertIn("net1.png", collected)
+
+            q1, q2, q3, q4 = data["questions"]
+            self.assertEqual(q1["answer"], {"keys": ["B"], "texts": ["80"]})
+            self.assertEqual(q1["kp"], ["HTTP", "端口"])
+            self.assertIn("![图](asset:net1.png)", q1["stem"])
+            self.assertEqual(q2["answer"], {"keys": ["A", "B"], "texts": ["TCP", "UDP"]})
+            self.assertEqual(q3["options"], [{"key": "A", "text": "对"}, {"key": "B", "text": "错"}])
+            self.assertEqual(q3["answer"], {"value": "对"})
+            self.assertEqual(q4["answer"], {"blanks": [{"no": 1, "alts": ["3", "三"]}]})
 
 
 if __name__ == "__main__":

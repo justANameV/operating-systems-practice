@@ -15,8 +15,10 @@ python build.py --all
 python build.py --banks os,example-minimal
 python build.py --include-example --out tests/_tmp_multi.html
 
-# 从操作系统汇总 Markdown 重新解析题库与配图并打包
+# 从固定模板 Markdown 解析更新任意题库与配图并打包（新题库自动生成默认 bank.json）
 python build.py --from-md "path/to/作业题目与正确答案汇总.md" --bank os
+python build.py --from-md "path/to/cn.md" --bank cn --all
+python tools/parsers/md_to_bank.py "path/to/cn.md" --bank cn --title "计算机网络"
 
 # 仅校验题库 JSON
 python build.py --validate banks/os/questions.json --config banks/os/bank.json

@@ -1,0 +1,5838 @@
+{
+ "meta": {
+  "title": "英语",
+  "source": "英语_本学期最后一次作业_作业题目汇总.md",
+  "total": 172,
+  "answered": 172,
+  "pending": 0,
+  "images": 0
+ },
+ "groups": [
+  "本学期最后一次作业，考试顺利",
+  "Review (Unit 1-5)",
+  "Review (Unit 6-10)"
+ ],
+ "assignments": [
+  {
+   "id": "U15-I",
+   "name": "I. Match the definition of the computer words and phrases.计算机词语解释匹配(10%)",
+   "group": "Review (Unit 1-5)",
+   "chapters": "",
+   "primaryChapter": "",
+   "status": "",
+   "teacherFocus": ""
+  },
+  {
+   "id": "U15-II",
+   "name": "II. Match the Chinese meaning of the compute words or phrases计算机词语汉英匹配(10%)",
+   "group": "Review (Unit 1-5)",
+   "chapters": "",
+   "primaryChapter": "",
+   "status": "",
+   "teacherFocus": ""
+  },
+  {
+   "id": "U15-III",
+   "name": "III. Using the computer terms to complete the sentences. 选择所提供的计算机术语完成句子(10%)",
+   "group": "Review (Unit 1-5)",
+   "chapters": "",
+   "primaryChapter": "",
+   "status": "",
+   "teacherFocus": ""
+  },
+  {
+   "id": "U15-IV",
+   "name": "IV. Translate the underlined parts into Chinese. （将划线部分译成汉语）(20%)",
+   "group": "Review (Unit 1-5)",
+   "chapters": "",
+   "primaryChapter": "",
+   "status": "",
+   "teacherFocus": ""
+  },
+  {
+   "id": "U15-V",
+   "name": "V. Translate the underlined parts into English. （把划线部分译成英语）(20%)",
+   "group": "Review (Unit 1-5)",
+   "chapters": "",
+   "primaryChapter": "",
+   "status": "",
+   "teacherFocus": ""
+  },
+  {
+   "id": "U15-VI",
+   "name": "VI. Complete the full name of the following abbreviations and put them into Chinese.（将缩略语的英语全程补充完整并译成汉语）(20%)",
+   "group": "Review (Unit 1-5)",
+   "chapters": "",
+   "primaryChapter": "",
+   "status": "",
+   "teacherFocus": ""
+  },
+  {
+   "id": "U15-VII",
+   "name": "VII. Put the underlines parts in the passage into Chinese (10%)",
+   "group": "Review (Unit 1-5)",
+   "chapters": "",
+   "primaryChapter": "",
+   "status": "",
+   "teacherFocus": ""
+  },
+  {
+   "id": "U610-I",
+   "name": "I. Match the definition of the computer words and phrases.计算机词语解释匹配(10%)",
+   "group": "Review (Unit 6-10)",
+   "chapters": "",
+   "primaryChapter": "",
+   "status": "",
+   "teacherFocus": ""
+  },
+  {
+   "id": "U610-II",
+   "name": "II. Match the Chinese meaning of the compute words or phrases计算机词语汉英匹配(10%)",
+   "group": "Review (Unit 6-10)",
+   "chapters": "",
+   "primaryChapter": "",
+   "status": "",
+   "teacherFocus": ""
+  },
+  {
+   "id": "U610-III",
+   "name": "III. Using the computer terms to complete the sentences. 选择所提供的计算机术语完成句子(10%)",
+   "group": "Review (Unit 6-10)",
+   "chapters": "",
+   "primaryChapter": "",
+   "status": "",
+   "teacherFocus": ""
+  },
+  {
+   "id": "U610-IV",
+   "name": "IV. Translate the underlined parts into Chinese. （将划线部分译成汉语）(20%)",
+   "group": "Review (Unit 6-10)",
+   "chapters": "",
+   "primaryChapter": "",
+   "status": "",
+   "teacherFocus": ""
+  },
+  {
+   "id": "U610-V",
+   "name": "V. Translate the underlined parts into English. （把划线部分译成英语）(20%)",
+   "group": "Review (Unit 6-10)",
+   "chapters": "",
+   "primaryChapter": "",
+   "status": "",
+   "teacherFocus": ""
+  },
+  {
+   "id": "U610-VI",
+   "name": "VI. Complete the full name of the following abbreviations and put them into Chinese.（将缩略语的英语全程补充完整并译成汉语）(20%)",
+   "group": "Review (Unit 6-10)",
+   "chapters": "",
+   "primaryChapter": "",
+   "status": "",
+   "teacherFocus": ""
+  },
+  {
+   "id": "U610-VII",
+   "name": "VII. Put the underlines parts in the passage into Chinese (10%)",
+   "group": "Review (Unit 6-10)",
+   "chapters": "",
+   "primaryChapter": "",
+   "status": "",
+   "teacherFocus": ""
+  }
+ ],
+ "questions": [
+  {
+   "id": "ENG-01",
+   "asg": "",
+   "asgName": "",
+   "group": "本学期最后一次作业，考试顺利",
+   "chapters": "",
+   "type": "单选题",
+   "stem": "Since it is a computer, and computers only understand binary information, the most sensible addressing scheme is one based on binary numbers. What does \"one\" refer to here?",
+   "options": [
+    {
+     "key": "A",
+     "text": "hub"
+    },
+    {
+     "key": "B",
+     "text": "an addressing scheme"
+    },
+    {
+     "key": "C",
+     "text": "session"
+    },
+    {
+     "key": "D",
+     "text": "decrement"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "B",
+   "answer": {
+    "keys": [
+     "B"
+    ],
+    "texts": [
+     "an addressing scheme"
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "ENG-02",
+   "asg": "",
+   "asgName": "",
+   "group": "本学期最后一次作业，考试顺利",
+   "chapters": "",
+   "type": "单选题",
+   "stem": "Establishing a connection between two points using a specific path on a network for the duration of a message exchange is called ( ).",
+   "options": [
+    {
+     "key": "A",
+     "text": "circuit switching"
+    },
+    {
+     "key": "B",
+     "text": "packet"
+    },
+    {
+     "key": "C",
+     "text": "circuit"
+    },
+    {
+     "key": "D",
+     "text": "packet switching"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "A",
+   "answer": {
+    "keys": [
+     "A"
+    ],
+    "texts": [
+     "circuit switching"
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "ENG-03",
+   "asg": "",
+   "asgName": "",
+   "group": "本学期最后一次作业，考试顺利",
+   "chapters": "",
+   "type": "单选题",
+   "stem": "The DBMS manages user requests so that users and other programs are free from having to understand where the data ( ) on storage media and in a multi-user system, who else may also be accessing the data.",
+   "options": [
+    {
+     "key": "A",
+     "text": "locating"
+    },
+    {
+     "key": "B",
+     "text": "is locating"
+    },
+    {
+     "key": "C",
+     "text": "to locate"
+    },
+    {
+     "key": "D",
+     "text": "is located"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "D",
+   "answer": {
+    "keys": [
+     "D"
+    ],
+    "texts": [
+     "is located"
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "ENG-04",
+   "asg": "",
+   "asgName": "",
+   "group": "本学期最后一次作业，考试顺利",
+   "chapters": "",
+   "type": "单选题",
+   "stem": "A ( ) is a program that lets you create, update, and administer a relational database.",
+   "options": [
+    {
+     "key": "A",
+     "text": "transmission unit"
+    },
+    {
+     "key": "B",
+     "text": "transmission media"
+    },
+    {
+     "key": "C",
+     "text": "object-oriented database management system"
+    },
+    {
+     "key": "D",
+     "text": "relational database management system"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "D",
+   "answer": {
+    "keys": [
+     "D"
+    ],
+    "texts": [
+     "relational database management system"
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "ENG-05",
+   "asg": "",
+   "asgName": "",
+   "group": "本学期最后一次作业，考试顺利",
+   "chapters": "",
+   "type": "单选题",
+   "stem": "In handling user requests, the DBMS ensures the integrity of the data. What does \"integrity\" mean?",
+   "options": [
+    {
+     "key": "A",
+     "text": "安全性"
+    },
+    {
+     "key": "B",
+     "text": "连续性"
+    },
+    {
+     "key": "C",
+     "text": "完整性"
+    },
+    {
+     "key": "D",
+     "text": "可靠性"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "C",
+   "answer": {
+    "keys": [
+     "C"
+    ],
+    "texts": [
+     "完整性"
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "ENG-06",
+   "asg": "",
+   "asgName": "",
+   "group": "本学期最后一次作业，考试顺利",
+   "chapters": "",
+   "type": "单选题",
+   "stem": "When sending a message over a network, the message is usually broken up into a smaller set of messages called ( ).",
+   "options": [
+    {
+     "key": "A",
+     "text": "zip"
+    },
+    {
+     "key": "B",
+     "text": "bandwidth"
+    },
+    {
+     "key": "C",
+     "text": "router"
+    },
+    {
+     "key": "D",
+     "text": "packets"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "D",
+   "answer": {
+    "keys": [
+     "D"
+    ],
+    "texts": [
+     "packets"
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "ENG-07",
+   "asg": "",
+   "asgName": "",
+   "group": "本学期最后一次作业，考试顺利",
+   "chapters": "",
+   "type": "单选题",
+   "stem": "A ( ) is a collection of information that is organized so that it can easily be accessed, managed, and updated.",
+   "options": [
+    {
+     "key": "A",
+     "text": "printer"
+    },
+    {
+     "key": "B",
+     "text": "processor"
+    },
+    {
+     "key": "C",
+     "text": "package"
+    },
+    {
+     "key": "D",
+     "text": "database"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "D",
+   "answer": {
+    "keys": [
+     "D"
+    ],
+    "texts": [
+     "database"
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "ENG-08",
+   "asg": "",
+   "asgName": "",
+   "group": "本学期最后一次作业，考试顺利",
+   "chapters": "",
+   "type": "单选题",
+   "stem": "Packets that follow the IP specification are called IP ( ).",
+   "options": [
+    {
+     "key": "A",
+     "text": "datum"
+    },
+    {
+     "key": "B",
+     "text": "datagrams"
+    },
+    {
+     "key": "C",
+     "text": "data"
+    },
+    {
+     "key": "D",
+     "text": "databases"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "B",
+   "answer": {
+    "keys": [
+     "B"
+    ],
+    "texts": [
+     "datagrams"
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "ENG-09",
+   "asg": "",
+   "asgName": "",
+   "group": "本学期最后一次作业，考试顺利",
+   "chapters": "",
+   "type": "单选题",
+   "stem": "The actual bandwidth is changing rapidly over time as network capacity ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "increasing"
+    },
+    {
+     "key": "B",
+     "text": "to increase"
+    },
+    {
+     "key": "C",
+     "text": "increases"
+    },
+    {
+     "key": "D",
+     "text": "increase"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "C",
+   "answer": {
+    "keys": [
+     "C"
+    ],
+    "texts": [
+     "increases"
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "ENG-10",
+   "asg": "",
+   "asgName": "",
+   "group": "本学期最后一次作业，考试顺利",
+   "chapters": "",
+   "type": "单选题",
+   "stem": "The network known as a local area network is a communication network ( ) of cables, computers and networking devices confined to a very small geographic region.",
+   "options": [
+    {
+     "key": "A",
+     "text": "consist"
+    },
+    {
+     "key": "B",
+     "text": "consists"
+    },
+    {
+     "key": "C",
+     "text": "consisted"
+    },
+    {
+     "key": "D",
+     "text": "consisting"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "D",
+   "answer": {
+    "keys": [
+     "D"
+    ],
+    "texts": [
+     "consisting"
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "ENG-11",
+   "asg": "",
+   "asgName": "",
+   "group": "本学期最后一次作业，考试顺利",
+   "chapters": "",
+   "type": "单选题",
+   "stem": "When talking about computer networks, ( ) refers to the capacity of a network.",
+   "options": [
+    {
+     "key": "A",
+     "text": "hub"
+    },
+    {
+     "key": "B",
+     "text": "bandwidth"
+    },
+    {
+     "key": "C",
+     "text": "courier"
+    },
+    {
+     "key": "D",
+     "text": "collision"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "B",
+   "answer": {
+    "keys": [
+     "B"
+    ],
+    "texts": [
+     "bandwidth"
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "ENG-12",
+   "asg": "",
+   "asgName": "",
+   "group": "本学期最后一次作业，考试顺利",
+   "chapters": "",
+   "type": "单选题",
+   "stem": "The OSI model divides the complex task of host-to-host networking, traditionally ( ) internetworking, into layers.",
+   "options": [
+    {
+     "key": "A",
+     "text": "to call"
+    },
+    {
+     "key": "B",
+     "text": "called"
+    },
+    {
+     "key": "C",
+     "text": "to be calling"
+    },
+    {
+     "key": "D",
+     "text": "calling"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "B",
+   "answer": {
+    "keys": [
+     "B"
+    ],
+    "texts": [
+     "called"
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "ENG-13",
+   "asg": "",
+   "asgName": "",
+   "group": "本学期最后一次作业，考试顺利",
+   "chapters": "",
+   "type": "单选题",
+   "stem": "In addition to ( ) relatively easy to create and access, a relational database has the important advantage of being easy to extend.",
+   "options": [
+    {
+     "key": "A",
+     "text": "being"
+    },
+    {
+     "key": "B",
+     "text": "did"
+    },
+    {
+     "key": "C",
+     "text": "done"
+    },
+    {
+     "key": "D",
+     "text": "be"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "A",
+   "answer": {
+    "keys": [
+     "A"
+    ],
+    "texts": [
+     "being"
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "ENG-14",
+   "asg": "",
+   "asgName": "",
+   "group": "本学期最后一次作业，考试顺利",
+   "chapters": "",
+   "type": "单选题",
+   "stem": "Relative to today's computers and transmission media, data is information ( ) into binary digital form.",
+   "options": [
+    {
+     "key": "A",
+     "text": "converts"
+    },
+    {
+     "key": "B",
+     "text": "convert"
+    },
+    {
+     "key": "C",
+     "text": "converted"
+    },
+    {
+     "key": "D",
+     "text": "converting"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "C",
+   "answer": {
+    "keys": [
+     "C"
+    ],
+    "texts": [
+     "converted"
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "ENG-15",
+   "asg": "",
+   "asgName": "",
+   "group": "本学期最后一次作业，考试顺利",
+   "chapters": "",
+   "type": "单选题",
+   "stem": "This is software that, as the name implies, is responsible for assembling the packets in the correct order and ( ) for missing packets.",
+   "options": [
+    {
+     "key": "A",
+     "text": "to check"
+    },
+    {
+     "key": "B",
+     "text": "checking"
+    },
+    {
+     "key": "C",
+     "text": "check"
+    },
+    {
+     "key": "D",
+     "text": "checked"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "B",
+   "answer": {
+    "keys": [
+     "B"
+    ],
+    "texts": [
+     "checking"
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "ENG-16",
+   "asg": "",
+   "asgName": "",
+   "group": "本学期最后一次作业，考试顺利",
+   "chapters": "",
+   "type": "单选题",
+   "stem": "All IPv4 addresses have this format: ( ) sets of numbers separated by periods.",
+   "options": [
+    {
+     "key": "A",
+     "text": "three"
+    },
+    {
+     "key": "B",
+     "text": "two"
+    },
+    {
+     "key": "C",
+     "text": "four"
+    },
+    {
+     "key": "D",
+     "text": "five"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "C",
+   "answer": {
+    "keys": [
+     "C"
+    ],
+    "texts": [
+     "four"
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "ENG-17",
+   "asg": "",
+   "asgName": "",
+   "group": "本学期最后一次作业，考试顺利",
+   "chapters": "",
+   "type": "单选题",
+   "stem": "The terms broadband, narrowband, and midband are often used to describe the ( ).",
+   "options": [
+    {
+     "key": "A",
+     "text": "datagram"
+    },
+    {
+     "key": "B",
+     "text": "notation"
+    },
+    {
+     "key": "C",
+     "text": "bandwidth"
+    },
+    {
+     "key": "D",
+     "text": "frame"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "C",
+   "answer": {
+    "keys": [
+     "C"
+    ],
+    "texts": [
+     "bandwidth"
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "ENG-18",
+   "asg": "",
+   "asgName": "",
+   "group": "本学期最后一次作业，考试顺利",
+   "chapters": "",
+   "type": "单选题",
+   "stem": "In computing, databases are sometimes classified according to their organizational approach. The most prevalent approach is the ( ), a tabular database in which data is defined so that it can be reorganized and accessed in a number of different ways.",
+   "options": [
+    {
+     "key": "A",
+     "text": "database management system"
+    },
+    {
+     "key": "B",
+     "text": "distributed database"
+    },
+    {
+     "key": "C",
+     "text": "relational database"
+    },
+    {
+     "key": "D",
+     "text": "object-oriented programming database"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "C",
+   "answer": {
+    "keys": [
+     "C"
+    ],
+    "texts": [
+     "relational database"
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "ENG-19",
+   "asg": "",
+   "asgName": "",
+   "group": "本学期最后一次作业，考试顺利",
+   "chapters": "",
+   "type": "单选题",
+   "stem": "Generally and in science, ( ) is a gathered body of facts.",
+   "options": [
+    {
+     "key": "A",
+     "text": "data"
+    },
+    {
+     "key": "B",
+     "text": "interaction"
+    },
+    {
+     "key": "C",
+     "text": "inheritance"
+    },
+    {
+     "key": "D",
+     "text": "interface"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "A",
+   "answer": {
+    "keys": [
+     "A"
+    ],
+    "texts": [
+     "data"
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "ENG-20",
+   "asg": "",
+   "asgName": "",
+   "group": "本学期最后一次作业，考试顺利",
+   "chapters": "",
+   "type": "单选题",
+   "stem": "In computing, ( ) is information that has been translated into a form that is more convenient to move or process.",
+   "options": [
+    {
+     "key": "A",
+     "text": "daragram"
+    },
+    {
+     "key": "B",
+     "text": "database"
+    },
+    {
+     "key": "C",
+     "text": "data"
+    },
+    {
+     "key": "D",
+     "text": "integrity"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "C",
+   "answer": {
+    "keys": [
+     "C"
+    ],
+    "texts": [
+     "data"
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "ENG-21",
+   "asg": "",
+   "asgName": "",
+   "group": "本学期最后一次作业，考试顺利",
+   "chapters": "",
+   "type": "单选题",
+   "stem": "The IP in TCP/IP stands for ( ) and is the protocol used by computers to communicate with each other on the Internet.",
+   "options": [
+    {
+     "key": "A",
+     "text": "Internet Process"
+    },
+    {
+     "key": "B",
+     "text": "Internet Program"
+    },
+    {
+     "key": "C",
+     "text": "Internet Protocol"
+    },
+    {
+     "key": "D",
+     "text": "Internet Procedure"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "C",
+   "answer": {
+    "keys": [
+     "C"
+    ],
+    "texts": [
+     "Internet Protocol"
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "ENG-22",
+   "asg": "",
+   "asgName": "",
+   "group": "本学期最后一次作业，考试顺利",
+   "chapters": "",
+   "type": "单选题",
+   "stem": "A ( ), sometimes just called a database manager, is a program that lets one or more computer users create and access data in a database.",
+   "options": [
+    {
+     "key": "A",
+     "text": "binary digital form"
+    },
+    {
+     "key": "B",
+     "text": "digital-encoded information"
+    },
+    {
+     "key": "C",
+     "text": "analog-encoded information"
+    },
+    {
+     "key": "D",
+     "text": "database management system"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "D",
+   "answer": {
+    "keys": [
+     "D"
+    ],
+    "texts": [
+     "database management system"
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "ENG-23",
+   "asg": "",
+   "asgName": "",
+   "group": "本学期最后一次作业，考试顺利",
+   "chapters": "",
+   "type": "单选题",
+   "stem": "The OSI stack contains seven layers: physical, data link, network, transport, session, presentation and ( ).",
+   "options": [
+    {
+     "key": "A",
+     "text": "adapter"
+    },
+    {
+     "key": "B",
+     "text": "application"
+    },
+    {
+     "key": "C",
+     "text": "mesh"
+    },
+    {
+     "key": "D",
+     "text": "conduit"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "B",
+   "answer": {
+    "keys": [
+     "B"
+    ],
+    "texts": [
+     "application"
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "ENG-24",
+   "asg": "",
+   "asgName": "",
+   "group": "本学期最后一次作业，考试顺利",
+   "chapters": "",
+   "type": "单选题",
+   "stem": "Ethernet is a very effective ( ) and it is easy to connect a computer into the network.",
+   "options": [
+    {
+     "key": "A",
+     "text": "circuit"
+    },
+    {
+     "key": "B",
+     "text": "packet"
+    },
+    {
+     "key": "C",
+     "text": "session"
+    },
+    {
+     "key": "D",
+     "text": "protocol"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "D",
+   "answer": {
+    "keys": [
+     "D"
+    ],
+    "texts": [
+     "protocol"
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "ENG-25",
+   "asg": "",
+   "asgName": "",
+   "group": "本学期最后一次作业，考试顺利",
+   "chapters": "",
+   "type": "单选题",
+   "stem": "The hub at the center of this network is a very simple piece of networking hardware that ( ) the data from one computer in the network and passes them on to the other computers in the network.",
+   "options": [
+    {
+     "key": "A",
+     "text": "takes"
+    },
+    {
+     "key": "B",
+     "text": "taking"
+    },
+    {
+     "key": "C",
+     "text": "taken"
+    },
+    {
+     "key": "D",
+     "text": "take"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "A",
+   "answer": {
+    "keys": [
+     "A"
+    ],
+    "texts": [
+     "takes"
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "ENG-26",
+   "asg": "",
+   "asgName": "",
+   "group": "本学期最后一次作业，考试顺利",
+   "chapters": "",
+   "type": "判断题",
+   "stem": "Java is a simple, secure, platform independent, reliable, architecture-neutral high-level programming language.",
+   "options": [
+    {
+     "key": "A",
+     "text": "对"
+    },
+    {
+     "key": "B",
+     "text": "错"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "对",
+   "answer": {
+    "value": "对"
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "ENG-27",
+   "asg": "",
+   "asgName": "",
+   "group": "本学期最后一次作业，考试顺利",
+   "chapters": "",
+   "type": "判断题",
+   "stem": "The Internet is the world's largest public LAN.",
+   "options": [
+    {
+     "key": "A",
+     "text": "对"
+    },
+    {
+     "key": "B",
+     "text": "错"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "错",
+   "answer": {
+    "value": "错"
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "ENG-28",
+   "asg": "",
+   "asgName": "",
+   "group": "本学期最后一次作业，考试顺利",
+   "chapters": "",
+   "type": "判断题",
+   "stem": "A local area network supplies networking capability to a group of computers in close proximity to each other such as in an office building, a school, or a home.",
+   "options": [
+    {
+     "key": "A",
+     "text": "对"
+    },
+    {
+     "key": "B",
+     "text": "错"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "对",
+   "answer": {
+    "value": "对"
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "ENG-29",
+   "asg": "",
+   "asgName": "",
+   "group": "本学期最后一次作业，考试顺利",
+   "chapters": "",
+   "type": "判断题",
+   "stem": "The two types of high-level network design are called client-server and peer-to-peer.",
+   "options": [
+    {
+     "key": "A",
+     "text": "对"
+    },
+    {
+     "key": "B",
+     "text": "错"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "对",
+   "answer": {
+    "value": "对"
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "ENG-30",
+   "asg": "",
+   "asgName": "",
+   "group": "本学期最后一次作业，考试顺利",
+   "chapters": "",
+   "type": "判断题",
+   "stem": "Popular protocols include TCP/IP, the most common protocol found on the Internet and in home networks.",
+   "options": [
+    {
+     "key": "A",
+     "text": "对"
+    },
+    {
+     "key": "B",
+     "text": "错"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "对",
+   "answer": {
+    "value": "对"
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "ENG-31",
+   "asg": "",
+   "asgName": "",
+   "group": "本学期最后一次作业，考试顺利",
+   "chapters": "",
+   "type": "判断题",
+   "stem": "Python is an open source and easy to learn programming language.",
+   "options": [
+    {
+     "key": "A",
+     "text": "对"
+    },
+    {
+     "key": "B",
+     "text": "错"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "对",
+   "answer": {
+    "value": "对"
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "ENG-32",
+   "asg": "",
+   "asgName": "",
+   "group": "本学期最后一次作业，考试顺利",
+   "chapters": "",
+   "type": "判断题",
+   "stem": "Common types of network topologies include bus, star, ring and mesh.",
+   "options": [
+    {
+     "key": "A",
+     "text": "对"
+    },
+    {
+     "key": "B",
+     "text": "错"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "对",
+   "answer": {
+    "value": "对"
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "ENG-33",
+   "asg": "",
+   "asgName": "",
+   "group": "本学期最后一次作业，考试顺利",
+   "chapters": "",
+   "type": "判断题",
+   "stem": "The term Internet today refers to the global network of public computers running Internet Protocol.",
+   "options": [
+    {
+     "key": "A",
+     "text": "对"
+    },
+    {
+     "key": "B",
+     "text": "错"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "对",
+   "answer": {
+    "value": "对"
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "ENG-34",
+   "asg": "",
+   "asgName": "",
+   "group": "本学期最后一次作业，考试顺利",
+   "chapters": "",
+   "type": "判断题",
+   "stem": "Python is platform independent, which means you can write code once and run it anywhere.",
+   "options": [
+    {
+     "key": "A",
+     "text": "对"
+    },
+    {
+     "key": "B",
+     "text": "错"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "对",
+   "answer": {
+    "value": "对"
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "ENG-35",
+   "asg": "",
+   "asgName": "",
+   "group": "本学期最后一次作业，考试顺利",
+   "chapters": "",
+   "type": "判断题",
+   "stem": "Object oriented programming language is based upon the objects.",
+   "options": [
+    {
+     "key": "A",
+     "text": "对"
+    },
+    {
+     "key": "B",
+     "text": "错"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "对",
+   "answer": {
+    "value": "对"
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "ENG-36",
+   "asg": "",
+   "asgName": "",
+   "group": "本学期最后一次作业，考试顺利",
+   "chapters": "",
+   "type": "判断题",
+   "stem": "Machine language is no easier to read because it is normally displayed in decimal form.",
+   "options": [
+    {
+     "key": "A",
+     "text": "对"
+    },
+    {
+     "key": "B",
+     "text": "错"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "错",
+   "answer": {
+    "value": "错"
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "ENG-37",
+   "asg": "",
+   "asgName": "",
+   "group": "本学期最后一次作业，考试顺利",
+   "chapters": "",
+   "type": "判断题",
+   "stem": "In networking, the communication language used by computer devices is called adapter.",
+   "options": [
+    {
+     "key": "A",
+     "text": "对"
+    },
+    {
+     "key": "B",
+     "text": "错"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "错",
+   "answer": {
+    "value": "错"
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "ENG-38",
+   "asg": "",
+   "asgName": "",
+   "group": "本学期最后一次作业，考试顺利",
+   "chapters": "",
+   "type": "判断题",
+   "stem": "On PCs, Microsoft Access is a popular example of a single or small-group user DBMS.",
+   "options": [
+    {
+     "key": "A",
+     "text": "对"
+    },
+    {
+     "key": "B",
+     "text": "错"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "对",
+   "answer": {
+    "value": "对"
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "ENG-39",
+   "asg": "",
+   "asgName": "",
+   "group": "本学期最后一次作业，考试顺利",
+   "chapters": "",
+   "type": "判断题",
+   "stem": "A wired network utilizes radio waves and/or microwaves to maintain communication channels between computers.",
+   "options": [
+    {
+     "key": "A",
+     "text": "对"
+    },
+    {
+     "key": "B",
+     "text": "错"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "错",
+   "answer": {
+    "value": "错"
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "ENG-40",
+   "asg": "",
+   "asgName": "",
+   "group": "本学期最后一次作业，考试顺利",
+   "chapters": "",
+   "type": "判断题",
+   "stem": "IBM's information management system was not one of the first DBMSs.",
+   "options": [
+    {
+     "key": "A",
+     "text": "对"
+    },
+    {
+     "key": "B",
+     "text": "错"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "错",
+   "answer": {
+    "value": "错"
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "ENG-41",
+   "asg": "",
+   "asgName": "",
+   "group": "本学期最后一次作业，考试顺利",
+   "chapters": "",
+   "type": "判断题",
+   "stem": "Wide area networks typically reach across a single home, whereas local area networks reach across cities, states, or even across the world.",
+   "options": [
+    {
+     "key": "A",
+     "text": "对"
+    },
+    {
+     "key": "B",
+     "text": "错"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "错",
+   "answer": {
+    "value": "错"
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "ENG-42",
+   "asg": "",
+   "asgName": "",
+   "group": "本学期最后一次作业，考试顺利",
+   "chapters": "",
+   "type": "判断题",
+   "stem": "A relational database is a collection of data items organized as a set of formally described tables from which data can be accessed or reassembled in many different ways without having to reorganize the database tables.",
+   "options": [
+    {
+     "key": "A",
+     "text": "对"
+    },
+    {
+     "key": "B",
+     "text": "错"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "对",
+   "answer": {
+    "value": "对"
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "ENG-43",
+   "asg": "",
+   "asgName": "",
+   "group": "本学期最后一次作业，考试顺利",
+   "chapters": "",
+   "type": "判断题",
+   "stem": "TCP/IP can only work in wired networks.",
+   "options": [
+    {
+     "key": "A",
+     "text": "对"
+    },
+    {
+     "key": "B",
+     "text": "错"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "错",
+   "answer": {
+    "value": "错"
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "ENG-44",
+   "asg": "",
+   "asgName": "",
+   "group": "本学期最后一次作业，考试顺利",
+   "chapters": "",
+   "type": "判断题",
+   "stem": "The standard user and application program interface to a relational database is the structured query language.",
+   "options": [
+    {
+     "key": "A",
+     "text": "对"
+    },
+    {
+     "key": "B",
+     "text": "错"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "对",
+   "answer": {
+    "value": "对"
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "ENG-45",
+   "asg": "",
+   "asgName": "",
+   "group": "本学期最后一次作业，考试顺利",
+   "chapters": "",
+   "type": "判断题",
+   "stem": "Low-level language is machine-independent programming language.",
+   "options": [
+    {
+     "key": "A",
+     "text": "对"
+    },
+    {
+     "key": "B",
+     "text": "错"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "错",
+   "answer": {
+    "value": "错"
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "ENG-46",
+   "asg": "",
+   "asgName": "",
+   "group": "本学期最后一次作业，考试顺利",
+   "chapters": "",
+   "type": "简答题",
+   "stem": "Match these abbreviations with their Chinese meanings.\n\n第1组：\n\n1. SQL\n2. MAN\n3. Kbps\n4. WLAN\n5. WAN\n6. TCP\n7. OSI\n8. AP\n9. Mbps\n10. Gbps",
+   "options": [
+    {
+     "key": "A",
+     "text": "访问点"
+    },
+    {
+     "key": "B",
+     "text": "无线局域网"
+    },
+    {
+     "key": "C",
+     "text": "吉比特每秒"
+    },
+    {
+     "key": "D",
+     "text": "开放系统互连"
+    },
+    {
+     "key": "E",
+     "text": "广域网"
+    },
+    {
+     "key": "F",
+     "text": "兆比特每秒"
+    },
+    {
+     "key": "G",
+     "text": "机构化查询语言"
+    },
+    {
+     "key": "H",
+     "text": "城域网"
+    },
+    {
+     "key": "I",
+     "text": "传输控制协议"
+    },
+    {
+     "key": "J",
+     "text": "千比特每秒"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "1-G：SQL — 机构化查询语言\n2-H：MAN — 城域网\n3-J：Kbps — 千比特每秒\n4-B：WLAN — 无线局域网\n5-E：WAN — 广域网\n6-I：TCP — 传输控制协议\n7-D：OSI — 开放系统互连\n8-A：AP — 访问点\n9-F：Mbps — 兆比特每秒\n10-C：Gbps — 吉比特每秒",
+   "answer": {
+    "text": "1-G：SQL — 机构化查询语言\n2-H：MAN — 城域网\n3-J：Kbps — 千比特每秒\n4-B：WLAN — 无线局域网\n5-E：WAN — 广域网\n6-I：TCP — 传输控制协议\n7-D：OSI — 开放系统互连\n8-A：AP — 访问点\n9-F：Mbps — 兆比特每秒\n10-C：Gbps — 吉比特每秒"
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U15-01",
+   "asg": "U15-I",
+   "asgName": "I. Match the definition of the computer words and phrases.计算机词语解释匹配(10%)",
+   "group": "Review (Unit 1-5)",
+   "chapters": "",
+   "type": "单选题",
+   "stem": "equipment made up of a combination of electronic and electromechanical (电子机械) components that uses software to process data",
+   "options": [
+    {
+     "key": "A",
+     "text": "laptop computer"
+    },
+    {
+     "key": "B",
+     "text": "voltage"
+    },
+    {
+     "key": "C",
+     "text": "computer"
+    },
+    {
+     "key": "D",
+     "text": "information"
+    },
+    {
+     "key": "E",
+     "text": "chip"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "C",
+   "answer": {
+    "keys": [
+     "C"
+    ],
+    "texts": [
+     "computer"
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U15-02",
+   "asg": "U15-I",
+   "asgName": "I. Match the definition of the computer words and phrases.计算机词语解释匹配(10%)",
+   "group": "Review (Unit 1-5)",
+   "chapters": "",
+   "type": "单选题",
+   "stem": "meaningful and useful facts that have been processed from data by a computer",
+   "options": [
+    {
+     "key": "A",
+     "text": "laptop computer"
+    },
+    {
+     "key": "B",
+     "text": "voltage"
+    },
+    {
+     "key": "C",
+     "text": "computer"
+    },
+    {
+     "key": "D",
+     "text": "information"
+    },
+    {
+     "key": "E",
+     "text": "chip"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "D",
+   "answer": {
+    "keys": [
+     "D"
+    ],
+    "texts": [
+     "information"
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U15-03",
+   "asg": "U15-I",
+   "asgName": "I. Match the definition of the computer words and phrases.计算机词语解释匹配(10%)",
+   "group": "Review (Unit 1-5)",
+   "chapters": "",
+   "type": "单选题",
+   "stem": "a kind of portable computer which can be put on the lap.",
+   "options": [
+    {
+     "key": "A",
+     "text": "laptop computer"
+    },
+    {
+     "key": "B",
+     "text": "voltage"
+    },
+    {
+     "key": "C",
+     "text": "computer"
+    },
+    {
+     "key": "D",
+     "text": "information"
+    },
+    {
+     "key": "E",
+     "text": "chip"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "A",
+   "answer": {
+    "keys": [
+     "A"
+    ],
+    "texts": [
+     "laptop computer"
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U15-04",
+   "asg": "U15-I",
+   "asgName": "I. Match the definition of the computer words and phrases.计算机词语解释匹配(10%)",
+   "group": "Review (Unit 1-5)",
+   "chapters": "",
+   "type": "单选题",
+   "stem": "electrical force measured in volts.",
+   "options": [
+    {
+     "key": "A",
+     "text": "laptop computer"
+    },
+    {
+     "key": "B",
+     "text": "voltage"
+    },
+    {
+     "key": "C",
+     "text": "computer"
+    },
+    {
+     "key": "D",
+     "text": "information"
+    },
+    {
+     "key": "E",
+     "text": "chip"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "B",
+   "answer": {
+    "keys": [
+     "B"
+    ],
+    "texts": [
+     "voltage"
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U15-05",
+   "asg": "U15-I",
+   "asgName": "I. Match the definition of the computer words and phrases.计算机词语解释匹配(10%)",
+   "group": "Review (Unit 1-5)",
+   "chapters": "",
+   "type": "单选题",
+   "stem": "a piece of semiconductor material on which integrated circuit are etched",
+   "options": [
+    {
+     "key": "A",
+     "text": "laptop computer"
+    },
+    {
+     "key": "B",
+     "text": "voltage"
+    },
+    {
+     "key": "C",
+     "text": "computer"
+    },
+    {
+     "key": "D",
+     "text": "information"
+    },
+    {
+     "key": "E",
+     "text": "chip"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "E",
+   "answer": {
+    "keys": [
+     "E"
+    ],
+    "texts": [
+     "chip"
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U15-06",
+   "asg": "U15-I",
+   "asgName": "I. Match the definition of the computer words and phrases.计算机词语解释匹配(10%)",
+   "group": "Review (Unit 1-5)",
+   "chapters": "",
+   "type": "单选题",
+   "stem": "a series of instructions that guides a computer through some process.",
+   "options": [
+    {
+     "key": "A",
+     "text": "terminal"
+    },
+    {
+     "key": "B",
+     "text": "drone"
+    },
+    {
+     "key": "C",
+     "text": "screen"
+    },
+    {
+     "key": "D",
+     "text": "firmware"
+    },
+    {
+     "key": "E",
+     "text": "computer program"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "E",
+   "answer": {
+    "keys": [
+     "E"
+    ],
+    "texts": [
+     "computer program"
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U15-07",
+   "asg": "U15-I",
+   "asgName": "I. Match the definition of the computer words and phrases.计算机词语解释匹配(10%)",
+   "group": "Review (Unit 1-5)",
+   "chapters": "",
+   "type": "单选题",
+   "stem": "a device that is on-line to the computer from a remote location.",
+   "options": [
+    {
+     "key": "A",
+     "text": "terminal"
+    },
+    {
+     "key": "B",
+     "text": "drone"
+    },
+    {
+     "key": "C",
+     "text": "screen"
+    },
+    {
+     "key": "D",
+     "text": "firmware"
+    },
+    {
+     "key": "E",
+     "text": "computer program"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "A",
+   "answer": {
+    "keys": [
+     "A"
+    ],
+    "texts": [
+     "terminal"
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U15-08",
+   "asg": "U15-I",
+   "asgName": "I. Match the definition of the computer words and phrases.计算机词语解释匹配(10%)",
+   "group": "Review (Unit 1-5)",
+   "chapters": "",
+   "type": "单选题",
+   "stem": "surface on which pictures or data are shown",
+   "options": [
+    {
+     "key": "A",
+     "text": "terminal"
+    },
+    {
+     "key": "B",
+     "text": "drone"
+    },
+    {
+     "key": "C",
+     "text": "screen"
+    },
+    {
+     "key": "D",
+     "text": "firmware"
+    },
+    {
+     "key": "E",
+     "text": "computer program"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "C",
+   "answer": {
+    "keys": [
+     "C"
+    ],
+    "texts": [
+     "screen"
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U15-09",
+   "asg": "U15-I",
+   "asgName": "I. Match the definition of the computer words and phrases.计算机词语解释匹配(10%)",
+   "group": "Review (Unit 1-5)",
+   "chapters": "",
+   "type": "单选题",
+   "stem": "an aircraft without a pilot, controlled from the ground.",
+   "options": [
+    {
+     "key": "A",
+     "text": "terminal"
+    },
+    {
+     "key": "B",
+     "text": "drone"
+    },
+    {
+     "key": "C",
+     "text": "screen"
+    },
+    {
+     "key": "D",
+     "text": "firmware"
+    },
+    {
+     "key": "E",
+     "text": "computer program"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "B",
+   "answer": {
+    "keys": [
+     "B"
+    ],
+    "texts": [
+     "drone"
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U15-10",
+   "asg": "U15-I",
+   "asgName": "I. Match the definition of the computer words and phrases.计算机词语解释匹配(10%)",
+   "group": "Review (Unit 1-5)",
+   "chapters": "",
+   "type": "单选题",
+   "stem": "a type of computer software that is stored in such a way that it cannot be changed or lost",
+   "options": [
+    {
+     "key": "A",
+     "text": "terminal"
+    },
+    {
+     "key": "B",
+     "text": "drone"
+    },
+    {
+     "key": "C",
+     "text": "screen"
+    },
+    {
+     "key": "D",
+     "text": "firmware"
+    },
+    {
+     "key": "E",
+     "text": "computer program"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "D",
+   "answer": {
+    "keys": [
+     "D"
+    ],
+    "texts": [
+     "firmware"
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U15-11",
+   "asg": "U15-II",
+   "asgName": "II. Match the Chinese meaning of the compute words or phrases计算机词语汉英匹配(10%)",
+   "group": "Review (Unit 1-5)",
+   "chapters": "",
+   "type": "单选题",
+   "stem": "外围设备",
+   "options": [
+    {
+     "key": "A",
+     "text": "main memory"
+    },
+    {
+     "key": "B",
+     "text": "processing hardware"
+    },
+    {
+     "key": "C",
+     "text": "peripheral device"
+    },
+    {
+     "key": "D",
+     "text": "analog data"
+    },
+    {
+     "key": "E",
+     "text": "personal computer"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "C",
+   "answer": {
+    "keys": [
+     "C"
+    ],
+    "texts": [
+     "peripheral device"
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U15-12",
+   "asg": "U15-II",
+   "asgName": "II. Match the Chinese meaning of the compute words or phrases计算机词语汉英匹配(10%)",
+   "group": "Review (Unit 1-5)",
+   "chapters": "",
+   "type": "单选题",
+   "stem": "处理硬件",
+   "options": [
+    {
+     "key": "A",
+     "text": "main memory"
+    },
+    {
+     "key": "B",
+     "text": "processing hardware"
+    },
+    {
+     "key": "C",
+     "text": "peripheral device"
+    },
+    {
+     "key": "D",
+     "text": "analog data"
+    },
+    {
+     "key": "E",
+     "text": "personal computer"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "B",
+   "answer": {
+    "keys": [
+     "B"
+    ],
+    "texts": [
+     "processing hardware"
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U15-13",
+   "asg": "U15-II",
+   "asgName": "II. Match the Chinese meaning of the compute words or phrases计算机词语汉英匹配(10%)",
+   "group": "Review (Unit 1-5)",
+   "chapters": "",
+   "type": "单选题",
+   "stem": "个人计算机",
+   "options": [
+    {
+     "key": "A",
+     "text": "main memory"
+    },
+    {
+     "key": "B",
+     "text": "processing hardware"
+    },
+    {
+     "key": "C",
+     "text": "peripheral device"
+    },
+    {
+     "key": "D",
+     "text": "analog data"
+    },
+    {
+     "key": "E",
+     "text": "personal computer"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "E",
+   "answer": {
+    "keys": [
+     "E"
+    ],
+    "texts": [
+     "personal computer"
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U15-14",
+   "asg": "U15-II",
+   "asgName": "II. Match the Chinese meaning of the compute words or phrases计算机词语汉英匹配(10%)",
+   "group": "Review (Unit 1-5)",
+   "chapters": "",
+   "type": "单选题",
+   "stem": "主存",
+   "options": [
+    {
+     "key": "A",
+     "text": "main memory"
+    },
+    {
+     "key": "B",
+     "text": "processing hardware"
+    },
+    {
+     "key": "C",
+     "text": "peripheral device"
+    },
+    {
+     "key": "D",
+     "text": "analog data"
+    },
+    {
+     "key": "E",
+     "text": "personal computer"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "A",
+   "answer": {
+    "keys": [
+     "A"
+    ],
+    "texts": [
+     "main memory"
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U15-15",
+   "asg": "U15-II",
+   "asgName": "II. Match the Chinese meaning of the compute words or phrases计算机词语汉英匹配(10%)",
+   "group": "Review (Unit 1-5)",
+   "chapters": "",
+   "type": "单选题",
+   "stem": "模拟数据",
+   "options": [
+    {
+     "key": "A",
+     "text": "main memory"
+    },
+    {
+     "key": "B",
+     "text": "processing hardware"
+    },
+    {
+     "key": "C",
+     "text": "peripheral device"
+    },
+    {
+     "key": "D",
+     "text": "analog data"
+    },
+    {
+     "key": "E",
+     "text": "personal computer"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "D",
+   "answer": {
+    "keys": [
+     "D"
+    ],
+    "texts": [
+     "analog data"
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U15-16",
+   "asg": "U15-II",
+   "asgName": "II. Match the Chinese meaning of the compute words or phrases计算机词语汉英匹配(10%)",
+   "group": "Review (Unit 1-5)",
+   "chapters": "",
+   "type": "单选题",
+   "stem": "存储地址",
+   "options": [
+    {
+     "key": "A",
+     "text": "electronic desktop"
+    },
+    {
+     "key": "B",
+     "text": "storage location"
+    },
+    {
+     "key": "C",
+     "text": "serial bus"
+    },
+    {
+     "key": "D",
+     "text": "parity chip"
+    },
+    {
+     "key": "E",
+     "text": "smart building"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "B",
+   "answer": {
+    "keys": [
+     "B"
+    ],
+    "texts": [
+     "storage location"
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U15-17",
+   "asg": "U15-II",
+   "asgName": "II. Match the Chinese meaning of the compute words or phrases计算机词语汉英匹配(10%)",
+   "group": "Review (Unit 1-5)",
+   "chapters": "",
+   "type": "单选题",
+   "stem": "电子桌面",
+   "options": [
+    {
+     "key": "A",
+     "text": "electronic desktop"
+    },
+    {
+     "key": "B",
+     "text": "storage location"
+    },
+    {
+     "key": "C",
+     "text": "serial bus"
+    },
+    {
+     "key": "D",
+     "text": "parity chip"
+    },
+    {
+     "key": "E",
+     "text": "smart building"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "A",
+   "answer": {
+    "keys": [
+     "A"
+    ],
+    "texts": [
+     "electronic desktop"
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U15-18",
+   "asg": "U15-II",
+   "asgName": "II. Match the Chinese meaning of the compute words or phrases计算机词语汉英匹配(10%)",
+   "group": "Review (Unit 1-5)",
+   "chapters": "",
+   "type": "单选题",
+   "stem": "串行总线",
+   "options": [
+    {
+     "key": "A",
+     "text": "electronic desktop"
+    },
+    {
+     "key": "B",
+     "text": "storage location"
+    },
+    {
+     "key": "C",
+     "text": "serial bus"
+    },
+    {
+     "key": "D",
+     "text": "parity chip"
+    },
+    {
+     "key": "E",
+     "text": "smart building"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "C",
+   "answer": {
+    "keys": [
+     "C"
+    ],
+    "texts": [
+     "serial bus"
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U15-19",
+   "asg": "U15-II",
+   "asgName": "II. Match the Chinese meaning of the compute words or phrases计算机词语汉英匹配(10%)",
+   "group": "Review (Unit 1-5)",
+   "chapters": "",
+   "type": "单选题",
+   "stem": "智能楼宇",
+   "options": [
+    {
+     "key": "A",
+     "text": "electronic desktop"
+    },
+    {
+     "key": "B",
+     "text": "storage location"
+    },
+    {
+     "key": "C",
+     "text": "serial bus"
+    },
+    {
+     "key": "D",
+     "text": "parity chip"
+    },
+    {
+     "key": "E",
+     "text": "smart building"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "E",
+   "answer": {
+    "keys": [
+     "E"
+    ],
+    "texts": [
+     "smart building"
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U15-20",
+   "asg": "U15-II",
+   "asgName": "II. Match the Chinese meaning of the compute words or phrases计算机词语汉英匹配(10%)",
+   "group": "Review (Unit 1-5)",
+   "chapters": "",
+   "type": "单选题",
+   "stem": "校验芯片",
+   "options": [
+    {
+     "key": "A",
+     "text": "electronic desktop"
+    },
+    {
+     "key": "B",
+     "text": "storage location"
+    },
+    {
+     "key": "C",
+     "text": "serial bus"
+    },
+    {
+     "key": "D",
+     "text": "parity chip"
+    },
+    {
+     "key": "E",
+     "text": "smart building"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "D",
+   "answer": {
+    "keys": [
+     "D"
+    ],
+    "texts": [
+     "parity chip"
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U15-21",
+   "asg": "U15-III",
+   "asgName": "III. Using the computer terms to complete the sentences. 选择所提供的计算机术语完成句子(10%)",
+   "group": "Review (Unit 1-5)",
+   "chapters": "",
+   "type": "单选题",
+   "stem": "The purpose of ________ is to collect data and convert it into a form suitable for computer processing.",
+   "options": [
+    {
+     "key": "A",
+     "text": "output hardware"
+    },
+    {
+     "key": "B",
+     "text": "Softcopy output"
+    },
+    {
+     "key": "C",
+     "text": "Machine language"
+    },
+    {
+     "key": "D",
+     "text": "personal computer"
+    },
+    {
+     "key": "E",
+     "text": "input hardware"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "E",
+   "answer": {
+    "keys": [
+     "E"
+    ],
+    "texts": [
+     "input hardware"
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U15-22",
+   "asg": "U15-III",
+   "asgName": "III. Using the computer terms to complete the sentences. 选择所提供的计算机术语完成句子(10%)",
+   "group": "Review (Unit 1-5)",
+   "chapters": "",
+   "type": "单选题",
+   "stem": "The purpose of ________ is to provide the user with the means to view information produced by the computer system.",
+   "options": [
+    {
+     "key": "A",
+     "text": "output hardware"
+    },
+    {
+     "key": "B",
+     "text": "Softcopy output"
+    },
+    {
+     "key": "C",
+     "text": "Machine language"
+    },
+    {
+     "key": "D",
+     "text": "personal computer"
+    },
+    {
+     "key": "E",
+     "text": "input hardware"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "A",
+   "answer": {
+    "keys": [
+     "A"
+    ],
+    "texts": [
+     "output hardware"
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U15-23",
+   "asg": "U15-III",
+   "asgName": "III. Using the computer terms to complete the sentences. 选择所提供的计算机术语完成句子(10%)",
+   "group": "Review (Unit 1-5)",
+   "chapters": "",
+   "type": "单选题",
+   "stem": "Many readers are probably already familiar with the microcomputer, also known as a ________ (PC).",
+   "options": [
+    {
+     "key": "A",
+     "text": "output hardware"
+    },
+    {
+     "key": "B",
+     "text": "Softcopy output"
+    },
+    {
+     "key": "C",
+     "text": "Machine language"
+    },
+    {
+     "key": "D",
+     "text": "personal computer"
+    },
+    {
+     "key": "E",
+     "text": "input hardware"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "D",
+   "answer": {
+    "keys": [
+     "D"
+    ],
+    "texts": [
+     "personal computer"
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U15-24",
+   "asg": "U15-III",
+   "asgName": "III. Using the computer terms to complete the sentences. 选择所提供的计算机术语完成句子(10%)",
+   "group": "Review (Unit 1-5)",
+   "chapters": "",
+   "type": "单选题",
+   "stem": "________ is displayed on a monitor.",
+   "options": [
+    {
+     "key": "A",
+     "text": "output hardware"
+    },
+    {
+     "key": "B",
+     "text": "Softcopy output"
+    },
+    {
+     "key": "C",
+     "text": "Machine language"
+    },
+    {
+     "key": "D",
+     "text": "personal computer"
+    },
+    {
+     "key": "E",
+     "text": "input hardware"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "B",
+   "answer": {
+    "keys": [
+     "B"
+    ],
+    "texts": [
+     "Softcopy output"
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U15-25",
+   "asg": "U15-III",
+   "asgName": "III. Using the computer terms to complete the sentences. 选择所提供的计算机术语完成句子(10%)",
+   "group": "Review (Unit 1-5)",
+   "chapters": "",
+   "type": "单选题",
+   "stem": "________ is the only language that the CPU can understand.",
+   "options": [
+    {
+     "key": "A",
+     "text": "output hardware"
+    },
+    {
+     "key": "B",
+     "text": "Softcopy output"
+    },
+    {
+     "key": "C",
+     "text": "Machine language"
+    },
+    {
+     "key": "D",
+     "text": "personal computer"
+    },
+    {
+     "key": "E",
+     "text": "input hardware"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "C",
+   "answer": {
+    "keys": [
+     "C"
+    ],
+    "texts": [
+     "Machine language"
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U15-26",
+   "asg": "U15-III",
+   "asgName": "III. Using the computer terms to complete the sentences. 选择所提供的计算机术语完成句子(10%)",
+   "group": "Review (Unit 1-5)",
+   "chapters": "",
+   "type": "单选题",
+   "stem": "To execute an instruction, the control unit of the CPU retrieves it from ________ and places it into a register.",
+   "options": [
+    {
+     "key": "A",
+     "text": "data processing"
+    },
+    {
+     "key": "B",
+     "text": "host system"
+    },
+    {
+     "key": "C",
+     "text": "main memory"
+    },
+    {
+     "key": "D",
+     "text": "embedded system"
+    },
+    {
+     "key": "E",
+     "text": "hard disks"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "C",
+   "answer": {
+    "keys": [
+     "C"
+    ],
+    "texts": [
+     "main memory"
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U15-27",
+   "asg": "U15-III",
+   "asgName": "III. Using the computer terms to complete the sentences. 选择所提供的计算机术语完成句子(10%)",
+   "group": "Review (Unit 1-5)",
+   "chapters": "",
+   "type": "单选题",
+   "stem": "Users often save their work frequently onto nonvolatile secondary storage devices such as diskettes or________.",
+   "options": [
+    {
+     "key": "A",
+     "text": "data processing"
+    },
+    {
+     "key": "B",
+     "text": "host system"
+    },
+    {
+     "key": "C",
+     "text": "main memory"
+    },
+    {
+     "key": "D",
+     "text": "embedded system"
+    },
+    {
+     "key": "E",
+     "text": "hard disks"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "E",
+   "answer": {
+    "keys": [
+     "E"
+    ],
+    "texts": [
+     "hard disks"
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U15-28",
+   "asg": "U15-III",
+   "asgName": "III. Using the computer terms to complete the sentences. 选择所提供的计算机术语完成句子(10%)",
+   "group": "Review (Unit 1-5)",
+   "chapters": "",
+   "type": "单选题",
+   "stem": "Processing of data into information refers to________.",
+   "options": [
+    {
+     "key": "A",
+     "text": "data processing"
+    },
+    {
+     "key": "B",
+     "text": "host system"
+    },
+    {
+     "key": "C",
+     "text": "main memory"
+    },
+    {
+     "key": "D",
+     "text": "embedded system"
+    },
+    {
+     "key": "E",
+     "text": "hard disks"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "A",
+   "answer": {
+    "keys": [
+     "A"
+    ],
+    "texts": [
+     "data processing"
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U15-29",
+   "asg": "U15-III",
+   "asgName": "III. Using the computer terms to complete the sentences. 选择所提供的计算机术语完成句子(10%)",
+   "group": "Review (Unit 1-5)",
+   "chapters": "",
+   "type": "单选题",
+   "stem": "An ________ is a combination of computer hardware and software designed for a specific function.",
+   "options": [
+    {
+     "key": "A",
+     "text": "data processing"
+    },
+    {
+     "key": "B",
+     "text": "host system"
+    },
+    {
+     "key": "C",
+     "text": "main memory"
+    },
+    {
+     "key": "D",
+     "text": "embedded system"
+    },
+    {
+     "key": "E",
+     "text": "hard disks"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "D",
+   "answer": {
+    "keys": [
+     "D"
+    ],
+    "texts": [
+     "embedded system"
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U15-30",
+   "asg": "U15-III",
+   "asgName": "III. Using the computer terms to complete the sentences. 选择所提供的计算机术语完成句子(10%)",
+   "group": "Review (Unit 1-5)",
+   "chapters": "",
+   "type": "单选题",
+   "stem": "Standalone embedded system are not reliant on a________.",
+   "options": [
+    {
+     "key": "A",
+     "text": "data processing"
+    },
+    {
+     "key": "B",
+     "text": "host system"
+    },
+    {
+     "key": "C",
+     "text": "main memory"
+    },
+    {
+     "key": "D",
+     "text": "embedded system"
+    },
+    {
+     "key": "E",
+     "text": "hard disks"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "B",
+   "answer": {
+    "keys": [
+     "B"
+    ],
+    "texts": [
+     "host system"
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U15-31",
+   "asg": "U15-IV",
+   "asgName": "IV. Translate the underlined parts into Chinese. （将划线部分译成汉语）(20%)",
+   "group": "Review (Unit 1-5)",
+   "chapters": "",
+   "type": "简答题",
+   "stem": "The amount of memory available determines whether you can run <u>simple or sophisticated software.</u>",
+   "options": [],
+   "hasAnswer": true,
+   "answerRaw": "简单的或复杂的软件",
+   "answer": {
+    "text": "简单的或复杂的软件"
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U15-32",
+   "asg": "U15-IV",
+   "asgName": "IV. Translate the underlined parts into Chinese. （将划线部分译成汉语）(20%)",
+   "group": "Review (Unit 1-5)",
+   "chapters": "",
+   "type": "简答题",
+   "stem": "The most common components of processing hardware are <u>the central processing unit and main memory</u>.",
+   "options": [],
+   "hasAnswer": true,
+   "answerRaw": "中央处理器和主存",
+   "answer": {
+    "text": "中央处理器和主存"
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U15-33",
+   "asg": "U15-IV",
+   "asgName": "IV. Translate the underlined parts into Chinese. （将划线部分译成汉语）(20%)",
+   "group": "Review (Unit 1-5)",
+   "chapters": "",
+   "type": "简答题",
+   "stem": "A microcomputer — generally used by only one person at a time — uses a <u>microprocessor chip</u> as its CPU.",
+   "options": [],
+   "hasAnswer": true,
+   "answerRaw": "微处理器芯片",
+   "answer": {
+    "text": "微处理器芯片"
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U15-34",
+   "asg": "U15-IV",
+   "asgName": "IV. Translate the underlined parts into Chinese. （将划线部分译成汉语）(20%)",
+   "group": "Review (Unit 1-5)",
+   "chapters": "",
+   "type": "简答题",
+   "stem": "The processing speed of the smaller computers ranges from. 7 to 40 mips i.e. <u>millions of instructions per second</u>.",
+   "options": [],
+   "hasAnswer": true,
+   "answerRaw": "每秒百万条指令",
+   "answer": {
+    "text": "每秒百万条指令"
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U15-35",
+   "asg": "U15-IV",
+   "asgName": "IV. Translate the underlined parts into Chinese. （将划线部分译成汉语）(20%)",
+   "group": "Review (Unit 1-5)",
+   "chapters": "",
+   "type": "简答题",
+   "stem": "In machine language, data and instructions are represented in <u>binary form</u> (0s and 1s)",
+   "options": [],
+   "hasAnswer": true,
+   "answerRaw": "二进制",
+   "answer": {
+    "text": "二进制"
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U15-36",
+   "asg": "U15-IV",
+   "asgName": "IV. Translate the underlined parts into Chinese. （将划线部分译成汉语）(20%)",
+   "group": "Review (Unit 1-5)",
+   "chapters": "",
+   "type": "简答题",
+   "stem": "The speed is expressed in megahertz (MHz); 1 MHz equals <u>1 million cycles per second</u>.",
+   "options": [],
+   "hasAnswer": true,
+   "answerRaw": "一百万周期每秒",
+   "answer": {
+    "text": "一百万周期每秒"
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U15-37",
+   "asg": "U15-IV",
+   "asgName": "IV. Translate the underlined parts into Chinese. （将划线部分译成汉语）(20%)",
+   "group": "Review (Unit 1-5)",
+   "chapters": "",
+   "type": "简答题",
+   "stem": "Computers with <u>closed architecture</u> such as some Macintosh microcomputers — do not allow the user to add expansion cards.",
+   "options": [],
+   "hasAnswer": true,
+   "answerRaw": "不具有开放式体系结构",
+   "answer": {
+    "text": "不具有开放式体系结构"
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U15-38",
+   "asg": "U15-IV",
+   "asgName": "IV. Translate the underlined parts into Chinese. （将划线部分译成汉语）(20%)",
+   "group": "Review (Unit 1-5)",
+   "chapters": "",
+   "type": "简答题",
+   "stem": "Because its storage capacity is smaller than RAM’s capacity, <u>cache memory</u> holds only those instructions and data that the processor needs immediately.",
+   "options": [],
+   "hasAnswer": true,
+   "answerRaw": "高速缓存",
+   "answer": {
+    "text": "高速缓存"
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U15-39",
+   "asg": "U15-IV",
+   "asgName": "IV. Translate the underlined parts into Chinese. （将划线部分译成汉语）(20%)",
+   "group": "Review (Unit 1-5)",
+   "chapters": "",
+   "type": "简答题",
+   "stem": "<u>Digital-to-analog (D-A) converters</u> change the digital data from the processor into analog data.",
+   "options": [],
+   "hasAnswer": true,
+   "answerRaw": "数模转换器",
+   "answer": {
+    "text": "数模转换器"
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U15-40",
+   "asg": "U15-IV",
+   "asgName": "IV. Translate the underlined parts into Chinese. （将划线部分译成汉语）(20%)",
+   "group": "Review (Unit 1-5)",
+   "chapters": "",
+   "type": "简答题",
+   "stem": "The embedded system is expected to continue growing rapidly, driven in large part by <u>the internet of things</u>.",
+   "options": [],
+   "hasAnswer": true,
+   "answerRaw": "物联网",
+   "answer": {
+    "text": "物联网"
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U15-41",
+   "asg": "U15-V",
+   "asgName": "V. Translate the underlined parts into English. （把划线部分译成英语）(20%)",
+   "group": "Review (Unit 1-5)",
+   "chapters": "",
+   "type": "简答题",
+   "stem": "信息的输出既可以是<u>硬拷贝形式</u>，也可以是<u>软拷贝的形式</u>。",
+   "options": [],
+   "hasAnswer": true,
+   "answerRaw": "hardcopy or softcopy form",
+   "answer": {
+    "text": "hardcopy or softcopy form"
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U15-42",
+   "asg": "U15-V",
+   "asgName": "V. Translate the underlined parts into English. （把划线部分译成英语）(20%)",
+   "group": "Review (Unit 1-5)",
+   "chapters": "",
+   "type": "简答题",
+   "stem": "加工处理硬件的目的是为了<u>检索解释</u>提供给计算机的软件指令并指导这些<u>指令的执行</u>。",
+   "options": [],
+   "hasAnswer": true,
+   "answerRaw": "retrieve, interpret，the execution of software instructions",
+   "answer": {
+    "text": "retrieve, interpret，the execution of software instructions"
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U15-43",
+   "asg": "U15-V",
+   "asgName": "V. Translate the underlined parts into English. （把划线部分译成英语）(20%)",
+   "group": "Review (Unit 1-5)",
+   "chapters": "",
+   "type": "简答题",
+   "stem": "巨型计算机能处理大量的<u>科学计算</u>。",
+   "options": [],
+   "hasAnswer": true,
+   "answerRaw": "scientific computation",
+   "answer": {
+    "text": "scientific computation"
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U15-44",
+   "asg": "U15-V",
+   "asgName": "V. Translate the underlined parts into English. （把划线部分译成英语）(20%)",
+   "group": "Review (Unit 1-5)",
+   "chapters": "",
+   "type": "简答题",
+   "stem": "<u>硅</u>是一种<u>半导体</u>，因为它有时导电有时不导电。",
+   "options": [],
+   "hasAnswer": true,
+   "answerRaw": "Silicon，semiconductor",
+   "answer": {
+    "text": "Silicon，semiconductor"
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U15-45",
+   "asg": "U15-V",
+   "asgName": "V. Translate the underlined parts into English. （把划线部分译成英语）(20%)",
+   "group": "Review (Unit 1-5)",
+   "chapters": "",
+   "type": "简答题",
+   "stem": "<u>总线</u>是信息从一个计算机部件流向另一个部件的<u>公共路径</u>。",
+   "options": [],
+   "hasAnswer": true,
+   "answerRaw": "bus，common pathway",
+   "answer": {
+    "text": "bus，common pathway"
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U15-46",
+   "asg": "U15-V",
+   "asgName": "V. Translate the underlined parts into English. （把划线部分译成英语）(20%)",
+   "group": "Review (Unit 1-5)",
+   "chapters": "",
+   "type": "简答题",
+   "stem": "总线以<u>串行</u>或<u>并行</u>数据传输方式传输或发送数据。",
+   "options": [],
+   "hasAnswer": true,
+   "answerRaw": "serial or parallel",
+   "answer": {
+    "text": "serial or parallel"
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U15-47",
+   "asg": "U15-V",
+   "asgName": "V. Translate the underlined parts into English. （把划线部分译成英语）(20%)",
+   "group": "Review (Unit 1-5)",
+   "chapters": "",
+   "type": "简答题",
+   "stem": "CPU只能利用存放在主存中的那些<u>软件指令及数据</u>。",
+   "options": [],
+   "hasAnswer": true,
+   "answerRaw": "software instructions and data",
+   "answer": {
+    "text": "software instructions and data"
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U15-48",
+   "asg": "U15-V",
+   "asgName": "V. Translate the underlined parts into English. （把划线部分译成英语）(20%)",
+   "group": "Review (Unit 1-5)",
+   "chapters": "",
+   "type": "简答题",
+   "stem": "用户经常将他们的东西存放在不易丢失的<u>辅助存储器</u>里，例如<u>软盘或硬盘</u>。",
+   "options": [],
+   "hasAnswer": true,
+   "answerRaw": "secondary storage devices，diskettes/floppy disks or hard disks",
+   "answer": {
+    "text": "secondary storage devices，diskettes/floppy disks or hard disks"
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U15-49",
+   "asg": "U15-V",
+   "asgName": "V. Translate the underlined parts into English. （把划线部分译成英语）(20%)",
+   "group": "Review (Unit 1-5)",
+   "chapters": "",
+   "type": "简答题",
+   "stem": "嵌入式系统是嵌入其他<u>机械或电气系统</u>的低成本、低功耗的小型计算机。",
+   "options": [],
+   "hasAnswer": true,
+   "answerRaw": "mechanical or electrical systems",
+   "answer": {
+    "text": "mechanical or electrical systems"
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U15-50",
+   "asg": "U15-V",
+   "asgName": "V. Translate the underlined parts into English. （把划线部分译成英语）(20%)",
+   "group": "Review (Unit 1-5)",
+   "chapters": "",
+   "type": "简答题",
+   "stem": "嵌入式系统通常由三个主要元素组成：硬件，软件和固件以及<u>实时操作系统</u>。",
+   "options": [],
+   "hasAnswer": true,
+   "answerRaw": "real-time operating systems",
+   "answer": {
+    "text": "real-time operating systems"
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U15-51",
+   "asg": "U15-VI",
+   "asgName": "VI. Complete the full name of the following abbreviations and put them into Chinese.（将缩略语的英语全程补充完整并译成汉语）(20%)",
+   "group": "Review (Unit 1-5)",
+   "chapters": "",
+   "type": "填空题",
+   "stem": "CPU: Central_________________________",
+   "options": [],
+   "hasAnswer": true,
+   "answerRaw": "(1) Processing Unit\n(2) 中央处理器",
+   "answer": {
+    "blanks": [
+     {
+      "no": 1,
+      "alts": [
+       "Processing Unit"
+      ]
+     },
+     {
+      "no": 2,
+      "alts": [
+       "中央处理器"
+      ]
+     }
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U15-52",
+   "asg": "U15-VI",
+   "asgName": "VI. Complete the full name of the following abbreviations and put them into Chinese.（将缩略语的英语全程补充完整并译成汉语）(20%)",
+   "group": "Review (Unit 1-5)",
+   "chapters": "",
+   "type": "填空题",
+   "stem": "MIPS: millions of _____________________",
+   "options": [],
+   "hasAnswer": true,
+   "answerRaw": "(1) instructions per second\n(2) 每秒钟百万指令",
+   "answer": {
+    "blanks": [
+     {
+      "no": 1,
+      "alts": [
+       "instructions per second"
+      ]
+     },
+     {
+      "no": 2,
+      "alts": [
+       "每秒钟百万指令"
+      ]
+     }
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U15-53",
+   "asg": "U15-VI",
+   "asgName": "VI. Complete the full name of the following abbreviations and put them into Chinese.（将缩略语的英语全程补充完整并译成汉语）(20%)",
+   "group": "Review (Unit 1-5)",
+   "chapters": "",
+   "type": "填空题",
+   "stem": "CPS: ____________________________ per second",
+   "options": [],
+   "hasAnswer": true,
+   "answerRaw": "(1) characters\n(2) 每秒钟字符数",
+   "answer": {
+    "blanks": [
+     {
+      "no": 1,
+      "alts": [
+       "characters"
+      ]
+     },
+     {
+      "no": 2,
+      "alts": [
+       "每秒钟字符数"
+      ]
+     }
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U15-54",
+   "asg": "U15-VI",
+   "asgName": "VI. Complete the full name of the following abbreviations and put them into Chinese.（将缩略语的英语全程补充完整并译成汉语）(20%)",
+   "group": "Review (Unit 1-5)",
+   "chapters": "",
+   "type": "填空题",
+   "stem": "ALU: _______________________________ Unit.",
+   "options": [],
+   "hasAnswer": true,
+   "answerRaw": "(1) Arithmetic/Logic\n(2) 算术/逻辑单元",
+   "answer": {
+    "blanks": [
+     {
+      "no": 1,
+      "alts": [
+       "Arithmetic/Logic"
+      ]
+     },
+     {
+      "no": 2,
+      "alts": [
+       "算术/逻辑单元"
+      ]
+     }
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U15-55",
+   "asg": "U15-VI",
+   "asgName": "VI. Complete the full name of the following abbreviations and put them into Chinese.（将缩略语的英语全程补充完整并译成汉语）(20%)",
+   "group": "Review (Unit 1-5)",
+   "chapters": "",
+   "type": "填空题",
+   "stem": "USB: ______________________________Bus",
+   "options": [],
+   "hasAnswer": true,
+   "answerRaw": "(1) Universal Serial\n(2) 通用串行总线",
+   "answer": {
+    "blanks": [
+     {
+      "no": 1,
+      "alts": [
+       "Universal Serial"
+      ]
+     },
+     {
+      "no": 2,
+      "alts": [
+       "通用串行总线"
+      ]
+     }
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U15-56",
+   "asg": "U15-VI",
+   "asgName": "VI. Complete the full name of the following abbreviations and put them into Chinese.（将缩略语的英语全程补充完整并译成汉语）(20%)",
+   "group": "Review (Unit 1-5)",
+   "chapters": "",
+   "type": "填空题",
+   "stem": "RAM: _____________________________Memory",
+   "options": [],
+   "hasAnswer": true,
+   "answerRaw": "(1) Random Access\n(2) 随机存取存储器",
+   "answer": {
+    "blanks": [
+     {
+      "no": 1,
+      "alts": [
+       "Random Access"
+      ]
+     },
+     {
+      "no": 2,
+      "alts": [
+       "随机存取存储器"
+      ]
+     }
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U15-57",
+   "asg": "U15-VI",
+   "asgName": "VI. Complete the full name of the following abbreviations and put them into Chinese.（将缩略语的英语全程补充完整并译成汉语）(20%)",
+   "group": "Review (Unit 1-5)",
+   "chapters": "",
+   "type": "填空题",
+   "stem": "ROM: _____________________________Memory",
+   "options": [],
+   "hasAnswer": true,
+   "answerRaw": "(1) Read Only\n(2) 只读存储器",
+   "answer": {
+    "blanks": [
+     {
+      "no": 1,
+      "alts": [
+       "Read Only"
+      ]
+     },
+     {
+      "no": 2,
+      "alts": [
+       "只读存储器"
+      ]
+     }
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U15-58",
+   "asg": "U15-VI",
+   "asgName": "VI. Complete the full name of the following abbreviations and put them into Chinese.（将缩略语的英语全程补充完整并译成汉语）(20%)",
+   "group": "Review (Unit 1-5)",
+   "chapters": "",
+   "type": "填空题",
+   "stem": "3-D: Three(3)________________________",
+   "options": [],
+   "hasAnswer": true,
+   "answerRaw": "(1) Dimensional\n(2) 三维",
+   "answer": {
+    "blanks": [
+     {
+      "no": 1,
+      "alts": [
+       "Dimensional"
+      ]
+     },
+     {
+      "no": 2,
+      "alts": [
+       "三维"
+      ]
+     }
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U15-59",
+   "asg": "U15-VI",
+   "asgName": "VI. Complete the full name of the following abbreviations and put them into Chinese.（将缩略语的英语全程补充完整并译成汉语）(20%)",
+   "group": "Review (Unit 1-5)",
+   "chapters": "",
+   "type": "填空题",
+   "stem": "GUI: Graphical User_______________________",
+   "options": [],
+   "hasAnswer": true,
+   "answerRaw": "(1) Interface\n(2) 图形用户界面",
+   "answer": {
+    "blanks": [
+     {
+      "no": 1,
+      "alts": [
+       "Interface"
+      ]
+     },
+     {
+      "no": 2,
+      "alts": [
+       "图形用户界面"
+      ]
+     }
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U15-60",
+   "asg": "U15-VI",
+   "asgName": "VI. Complete the full name of the following abbreviations and put them into Chinese.（将缩略语的英语全程补充完整并译成汉语）(20%)",
+   "group": "Review (Unit 1-5)",
+   "chapters": "",
+   "type": "填空题",
+   "stem": "IC: ___________________________________Circuit",
+   "options": [],
+   "hasAnswer": true,
+   "answerRaw": "(1) Integrated\n(2) 集成电路",
+   "answer": {
+    "blanks": [
+     {
+      "no": 1,
+      "alts": [
+       "Integrated"
+      ]
+     },
+     {
+      "no": 2,
+      "alts": [
+       "集成电路"
+      ]
+     }
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U15-61",
+   "asg": "U15-VII",
+   "asgName": "VII. Put the underlines parts in the passage into Chinese (10%)",
+   "group": "Review (Unit 1-5)",
+   "chapters": "",
+   "type": "简答题",
+   "stem": "Cache memory, also called cache, supplementary memory system that temporarily stores frequently used instructions and data for quicker processing by the central processing unit (CPU) of a computer.",
+   "options": [],
+   "hasAnswer": true,
+   "answerRaw": "高速缓冲存储器，也称为缓冲存储器（Cache），是一种辅助存储器系统，它临时存储经常使用的指令和数据，以便计算机的中央处理单元（CPU）更快地处理。",
+   "answer": {
+    "text": "高速缓冲存储器，也称为缓冲存储器（Cache），是一种辅助存储器系统，它临时存储经常使用的指令和数据，以便计算机的中央处理单元（CPU）更快地处理。"
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U15-62",
+   "asg": "U15-VII",
+   "asgName": "VII. Put the underlines parts in the passage into Chinese (10%)",
+   "group": "Review (Unit 1-5)",
+   "chapters": "",
+   "type": "简答题",
+   "stem": "Cache holds a copy of only the most frequently used information or program codes stored in the main memory.",
+   "options": [],
+   "hasAnswer": true,
+   "answerRaw": "缓存仅保存存储在主存储器中的最常用信息或程序代码的副本。",
+   "answer": {
+    "text": "缓存仅保存存储在主存储器中的最常用信息或程序代码的副本。"
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U610-01",
+   "asg": "U610-I",
+   "asgName": "I. Match the definition of the computer words and phrases.计算机词语解释匹配(10%)",
+   "group": "Review (Unit 6-10)",
+   "chapters": "",
+   "type": "单选题",
+   "stem": "a very short electromagnetic wave used for cooking food or for sending information by radio or radar.",
+   "options": [
+    {
+     "key": "A",
+     "text": "directory"
+    },
+    {
+     "key": "B",
+     "text": "maintenance"
+    },
+    {
+     "key": "C",
+     "text": "microwave"
+    },
+    {
+     "key": "D",
+     "text": "adapter"
+    },
+    {
+     "key": "E",
+     "text": "synchronous"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "C",
+   "answer": {
+    "keys": [
+     "C"
+    ],
+    "texts": [
+     "microwave"
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U610-02",
+   "asg": "U610-I",
+   "asgName": "I. Match the definition of the computer words and phrases.计算机词语解释匹配(10%)",
+   "group": "Review (Unit 6-10)",
+   "chapters": "",
+   "type": "单选题",
+   "stem": "an add-in board that expands the capabilities of a computer system.",
+   "options": [
+    {
+     "key": "A",
+     "text": "directory"
+    },
+    {
+     "key": "B",
+     "text": "maintenance"
+    },
+    {
+     "key": "C",
+     "text": "microwave"
+    },
+    {
+     "key": "D",
+     "text": "adapter"
+    },
+    {
+     "key": "E",
+     "text": "synchronous"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "D",
+   "answer": {
+    "keys": [
+     "D"
+    ],
+    "texts": [
+     "adapter"
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U610-03",
+   "asg": "U610-I",
+   "asgName": "I. Match the definition of the computer words and phrases.计算机词语解释匹配(10%)",
+   "group": "Review (Unit 6-10)",
+   "chapters": "",
+   "type": "单选题",
+   "stem": "the act of keeping sth in good condition by checking or repairing it regularly.",
+   "options": [
+    {
+     "key": "A",
+     "text": "directory"
+    },
+    {
+     "key": "B",
+     "text": "maintenance"
+    },
+    {
+     "key": "C",
+     "text": "microwave"
+    },
+    {
+     "key": "D",
+     "text": "adapter"
+    },
+    {
+     "key": "E",
+     "text": "synchronous"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "B",
+   "answer": {
+    "keys": [
+     "B"
+    ],
+    "texts": [
+     "maintenance"
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U610-04",
+   "asg": "U610-I",
+   "asgName": "I. Match the definition of the computer words and phrases.计算机词语解释匹配(10%)",
+   "group": "Review (Unit 6-10)",
+   "chapters": "",
+   "type": "单选题",
+   "stem": "a file containing a group of other files or programs in a computer.",
+   "options": [
+    {
+     "key": "A",
+     "text": "directory"
+    },
+    {
+     "key": "B",
+     "text": "maintenance"
+    },
+    {
+     "key": "C",
+     "text": "microwave"
+    },
+    {
+     "key": "D",
+     "text": "adapter"
+    },
+    {
+     "key": "E",
+     "text": "synchronous"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "A",
+   "answer": {
+    "keys": [
+     "A"
+    ],
+    "texts": [
+     "directory"
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U610-05",
+   "asg": "U610-I",
+   "asgName": "I. Match the definition of the computer words and phrases.计算机词语解释匹配(10%)",
+   "group": "Review (Unit 6-10)",
+   "chapters": "",
+   "type": "单选题",
+   "stem": "taking place at precisely the same time, agreeing in time, speeds, etc.",
+   "options": [
+    {
+     "key": "A",
+     "text": "directory"
+    },
+    {
+     "key": "B",
+     "text": "maintenance"
+    },
+    {
+     "key": "C",
+     "text": "microwave"
+    },
+    {
+     "key": "D",
+     "text": "adapter"
+    },
+    {
+     "key": "E",
+     "text": "synchronous"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "E",
+   "answer": {
+    "keys": [
+     "E"
+    ],
+    "texts": [
+     "synchronous"
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U610-06",
+   "asg": "U610-I",
+   "asgName": "I. Match the definition of the computer words and phrases.计算机词语解释匹配(10%)",
+   "group": "Review (Unit 6-10)",
+   "chapters": "",
+   "type": "单选题",
+   "stem": "a type of network cable consisting of two wires, one of which is contained totally within the other",
+   "options": [
+    {
+     "key": "A",
+     "text": "zip"
+    },
+    {
+     "key": "B",
+     "text": "profile"
+    },
+    {
+     "key": "C",
+     "text": "coaxial cable"
+    },
+    {
+     "key": "D",
+     "text": "binary number"
+    },
+    {
+     "key": "E",
+     "text": "interface"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "C",
+   "answer": {
+    "keys": [
+     "C"
+    ],
+    "texts": [
+     "coaxial cable"
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U610-07",
+   "asg": "U610-I",
+   "asgName": "I. Match the definition of the computer words and phrases.计算机词语解释匹配(10%)",
+   "group": "Review (Unit 6-10)",
+   "chapters": "",
+   "type": "单选题",
+   "stem": "a number that is expressed using 1 and 0.",
+   "options": [
+    {
+     "key": "A",
+     "text": "zip"
+    },
+    {
+     "key": "B",
+     "text": "profile"
+    },
+    {
+     "key": "C",
+     "text": "coaxial cable"
+    },
+    {
+     "key": "D",
+     "text": "binary number"
+    },
+    {
+     "key": "E",
+     "text": "interface"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "D",
+   "answer": {
+    "keys": [
+     "D"
+    ],
+    "texts": [
+     "binary number"
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U610-08",
+   "asg": "U610-I",
+   "asgName": "I. Match the definition of the computer words and phrases.计算机词语解释匹配(10%)",
+   "group": "Review (Unit 6-10)",
+   "chapters": "",
+   "type": "单选题",
+   "stem": "to compress (= reduce the size of) a computer file so that it uses less space, and can be more easily sent or stored.",
+   "options": [
+    {
+     "key": "A",
+     "text": "zip"
+    },
+    {
+     "key": "B",
+     "text": "profile"
+    },
+    {
+     "key": "C",
+     "text": "coaxial cable"
+    },
+    {
+     "key": "D",
+     "text": "binary number"
+    },
+    {
+     "key": "E",
+     "text": "interface"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "A",
+   "answer": {
+    "keys": [
+     "A"
+    ],
+    "texts": [
+     "zip"
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U610-09",
+   "asg": "U610-I",
+   "asgName": "I. Match the definition of the computer words and phrases.计算机词语解释匹配(10%)",
+   "group": "Review (Unit 6-10)",
+   "chapters": "",
+   "type": "单选题",
+   "stem": "a short description that gives important details about a person, a group of people, or a place",
+   "options": [
+    {
+     "key": "A",
+     "text": "zip"
+    },
+    {
+     "key": "B",
+     "text": "profile"
+    },
+    {
+     "key": "C",
+     "text": "coaxial cable"
+    },
+    {
+     "key": "D",
+     "text": "binary number"
+    },
+    {
+     "key": "E",
+     "text": "interface"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "B",
+   "answer": {
+    "keys": [
+     "B"
+    ],
+    "texts": [
+     "profile"
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U610-10",
+   "asg": "U610-I",
+   "asgName": "I. Match the definition of the computer words and phrases.计算机词语解释匹配(10%)",
+   "group": "Review (Unit 6-10)",
+   "chapters": "",
+   "type": "单选题",
+   "stem": "a connection between two pieces of electronic equipment, or between a person and a computer",
+   "options": [
+    {
+     "key": "A",
+     "text": "zip"
+    },
+    {
+     "key": "B",
+     "text": "profile"
+    },
+    {
+     "key": "C",
+     "text": "coaxial cable"
+    },
+    {
+     "key": "D",
+     "text": "binary number"
+    },
+    {
+     "key": "E",
+     "text": "interface"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "E",
+   "answer": {
+    "keys": [
+     "E"
+    ],
+    "texts": [
+     "interface"
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U610-11",
+   "asg": "U610-II",
+   "asgName": "II. Match the Chinese meaning of the compute words or phrases计算机词语汉英匹配(10%)",
+   "group": "Review (Unit 6-10)",
+   "chapters": "",
+   "type": "单选题",
+   "stem": "Ethernet cables",
+   "options": [
+    {
+     "key": "A",
+     "text": "主机"
+    },
+    {
+     "key": "B",
+     "text": "离线设备，脱机装置"
+    },
+    {
+     "key": "C",
+     "text": "信道"
+    },
+    {
+     "key": "D",
+     "text": "以太网电缆"
+    },
+    {
+     "key": "E",
+     "text": "屏蔽电缆"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "D",
+   "answer": {
+    "keys": [
+     "D"
+    ],
+    "texts": [
+     "以太网电缆"
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U610-12",
+   "asg": "U610-II",
+   "asgName": "II. Match the Chinese meaning of the compute words or phrases计算机词语汉英匹配(10%)",
+   "group": "Review (Unit 6-10)",
+   "chapters": "",
+   "type": "单选题",
+   "stem": "communication channel",
+   "options": [
+    {
+     "key": "A",
+     "text": "主机"
+    },
+    {
+     "key": "B",
+     "text": "离线设备，脱机装置"
+    },
+    {
+     "key": "C",
+     "text": "信道"
+    },
+    {
+     "key": "D",
+     "text": "以太网电缆"
+    },
+    {
+     "key": "E",
+     "text": "屏蔽电缆"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "C",
+   "answer": {
+    "keys": [
+     "C"
+    ],
+    "texts": [
+     "信道"
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U610-13",
+   "asg": "U610-II",
+   "asgName": "II. Match the Chinese meaning of the compute words or phrases计算机词语汉英匹配(10%)",
+   "group": "Review (Unit 6-10)",
+   "chapters": "",
+   "type": "单选题",
+   "stem": "shielded cable",
+   "options": [
+    {
+     "key": "A",
+     "text": "主机"
+    },
+    {
+     "key": "B",
+     "text": "离线设备，脱机装置"
+    },
+    {
+     "key": "C",
+     "text": "信道"
+    },
+    {
+     "key": "D",
+     "text": "以太网电缆"
+    },
+    {
+     "key": "E",
+     "text": "屏蔽电缆"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "E",
+   "answer": {
+    "keys": [
+     "E"
+    ],
+    "texts": [
+     "屏蔽电缆"
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U610-14",
+   "asg": "U610-II",
+   "asgName": "II. Match the Chinese meaning of the compute words or phrases计算机词语汉英匹配(10%)",
+   "group": "Review (Unit 6-10)",
+   "chapters": "",
+   "type": "单选题",
+   "stem": "host computer",
+   "options": [
+    {
+     "key": "A",
+     "text": "主机"
+    },
+    {
+     "key": "B",
+     "text": "离线设备，脱机装置"
+    },
+    {
+     "key": "C",
+     "text": "信道"
+    },
+    {
+     "key": "D",
+     "text": "以太网电缆"
+    },
+    {
+     "key": "E",
+     "text": "屏蔽电缆"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "A",
+   "answer": {
+    "keys": [
+     "A"
+    ],
+    "texts": [
+     "主机"
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U610-15",
+   "asg": "U610-II",
+   "asgName": "II. Match the Chinese meaning of the compute words or phrases计算机词语汉英匹配(10%)",
+   "group": "Review (Unit 6-10)",
+   "chapters": "",
+   "type": "单选题",
+   "stem": "off-line device",
+   "options": [
+    {
+     "key": "A",
+     "text": "主机"
+    },
+    {
+     "key": "B",
+     "text": "离线设备，脱机装置"
+    },
+    {
+     "key": "C",
+     "text": "信道"
+    },
+    {
+     "key": "D",
+     "text": "以太网电缆"
+    },
+    {
+     "key": "E",
+     "text": "屏蔽电缆"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "B",
+   "answer": {
+    "keys": [
+     "B"
+    ],
+    "texts": [
+     "离线设备，脱机装置"
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U610-16",
+   "asg": "U610-II",
+   "asgName": "II. Match the Chinese meaning of the compute words or phrases计算机词语汉英匹配(10%)",
+   "group": "Review (Unit 6-10)",
+   "chapters": "",
+   "type": "单选题",
+   "stem": "network adapter",
+   "options": [
+    {
+     "key": "A",
+     "text": "中继站"
+    },
+    {
+     "key": "B",
+     "text": "星形网络"
+    },
+    {
+     "key": "C",
+     "text": "模拟编码信息"
+    },
+    {
+     "key": "D",
+     "text": "电子邮件"
+    },
+    {
+     "key": "E",
+     "text": "网络适配器"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "E",
+   "answer": {
+    "keys": [
+     "E"
+    ],
+    "texts": [
+     "网络适配器"
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U610-17",
+   "asg": "U610-II",
+   "asgName": "II. Match the Chinese meaning of the compute words or phrases计算机词语汉英匹配(10%)",
+   "group": "Review (Unit 6-10)",
+   "chapters": "",
+   "type": "单选题",
+   "stem": "analog-encoded information",
+   "options": [
+    {
+     "key": "A",
+     "text": "中继站"
+    },
+    {
+     "key": "B",
+     "text": "星形网络"
+    },
+    {
+     "key": "C",
+     "text": "模拟编码信息"
+    },
+    {
+     "key": "D",
+     "text": "电子邮件"
+    },
+    {
+     "key": "E",
+     "text": "网络适配器"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "C",
+   "answer": {
+    "keys": [
+     "C"
+    ],
+    "texts": [
+     "模拟编码信息"
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U610-18",
+   "asg": "U610-II",
+   "asgName": "II. Match the Chinese meaning of the compute words or phrases计算机词语汉英匹配(10%)",
+   "group": "Review (Unit 6-10)",
+   "chapters": "",
+   "type": "单选题",
+   "stem": "relay station",
+   "options": [
+    {
+     "key": "A",
+     "text": "中继站"
+    },
+    {
+     "key": "B",
+     "text": "星形网络"
+    },
+    {
+     "key": "C",
+     "text": "模拟编码信息"
+    },
+    {
+     "key": "D",
+     "text": "电子邮件"
+    },
+    {
+     "key": "E",
+     "text": "网络适配器"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "A",
+   "answer": {
+    "keys": [
+     "A"
+    ],
+    "texts": [
+     "中继站"
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U610-19",
+   "asg": "U610-II",
+   "asgName": "II. Match the Chinese meaning of the compute words or phrases计算机词语汉英匹配(10%)",
+   "group": "Review (Unit 6-10)",
+   "chapters": "",
+   "type": "单选题",
+   "stem": "star network",
+   "options": [
+    {
+     "key": "A",
+     "text": "中继站"
+    },
+    {
+     "key": "B",
+     "text": "星形网络"
+    },
+    {
+     "key": "C",
+     "text": "模拟编码信息"
+    },
+    {
+     "key": "D",
+     "text": "电子邮件"
+    },
+    {
+     "key": "E",
+     "text": "网络适配器"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "B",
+   "answer": {
+    "keys": [
+     "B"
+    ],
+    "texts": [
+     "星形网络"
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U610-20",
+   "asg": "U610-II",
+   "asgName": "II. Match the Chinese meaning of the compute words or phrases计算机词语汉英匹配(10%)",
+   "group": "Review (Unit 6-10)",
+   "chapters": "",
+   "type": "单选题",
+   "stem": "electronic mail",
+   "options": [
+    {
+     "key": "A",
+     "text": "中继站"
+    },
+    {
+     "key": "B",
+     "text": "星形网络"
+    },
+    {
+     "key": "C",
+     "text": "模拟编码信息"
+    },
+    {
+     "key": "D",
+     "text": "电子邮件"
+    },
+    {
+     "key": "E",
+     "text": "网络适配器"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "D",
+   "answer": {
+    "keys": [
+     "D"
+    ],
+    "texts": [
+     "电子邮件"
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U610-21",
+   "asg": "U610-III",
+   "asgName": "III. Using the computer terms to complete the sentences. 选择所提供的计算机术语完成句子(10%)",
+   "group": "Review (Unit 6-10)",
+   "chapters": "",
+   "type": "单选题",
+   "stem": "An operating system (OS) is an ________ between a computer user and computer hardware.",
+   "options": [
+    {
+     "key": "A",
+     "text": "Wide area networks"
+    },
+    {
+     "key": "B",
+     "text": "Main memory"
+    },
+    {
+     "key": "C",
+     "text": "directories"
+    },
+    {
+     "key": "D",
+     "text": "Internet"
+    },
+    {
+     "key": "E",
+     "text": "interface"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "E",
+   "answer": {
+    "keys": [
+     "E"
+    ],
+    "texts": [
+     "interface"
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U610-22",
+   "asg": "U610-III",
+   "asgName": "III. Using the computer terms to complete the sentences. 选择所提供的计算机术语完成句子(10%)",
+   "group": "Review (Unit 6-10)",
+   "chapters": "",
+   "type": "单选题",
+   "stem": "A file system is normally organized into ________for easy navigation and usage.",
+   "options": [
+    {
+     "key": "A",
+     "text": "Wide area networks"
+    },
+    {
+     "key": "B",
+     "text": "Main memory"
+    },
+    {
+     "key": "C",
+     "text": "directories"
+    },
+    {
+     "key": "D",
+     "text": "Internet"
+    },
+    {
+     "key": "E",
+     "text": "interface"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "C",
+   "answer": {
+    "keys": [
+     "C"
+    ],
+    "texts": [
+     "directories"
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U610-23",
+   "asg": "U610-III",
+   "asgName": "III. Using the computer terms to complete the sentences. 选择所提供的计算机术语完成句子(10%)",
+   "group": "Review (Unit 6-10)",
+   "chapters": "",
+   "type": "单选题",
+   "stem": "_________ (WANs), reach across cities, states, or even across the world.",
+   "options": [
+    {
+     "key": "A",
+     "text": "Wide area networks"
+    },
+    {
+     "key": "B",
+     "text": "Main memory"
+    },
+    {
+     "key": "C",
+     "text": "directories"
+    },
+    {
+     "key": "D",
+     "text": "Internet"
+    },
+    {
+     "key": "E",
+     "text": "interface"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "A",
+   "answer": {
+    "keys": [
+     "A"
+    ],
+    "texts": [
+     "Wide area networks"
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U610-24",
+   "asg": "U610-III",
+   "asgName": "III. Using the computer terms to complete the sentences. 选择所提供的计算机术语完成句子(10%)",
+   "group": "Review (Unit 6-10)",
+   "chapters": "",
+   "type": "单选题",
+   "stem": "The world’s most popular WAN is the________.",
+   "options": [
+    {
+     "key": "A",
+     "text": "Wide area networks"
+    },
+    {
+     "key": "B",
+     "text": "Main memory"
+    },
+    {
+     "key": "C",
+     "text": "directories"
+    },
+    {
+     "key": "D",
+     "text": "Internet"
+    },
+    {
+     "key": "E",
+     "text": "interface"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "D",
+   "answer": {
+    "keys": [
+     "D"
+    ],
+    "texts": [
+     "Internet"
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U610-25",
+   "asg": "U610-III",
+   "asgName": "III. Using the computer terms to complete the sentences. 选择所提供的计算机术语完成句子(10%)",
+   "group": "Review (Unit 6-10)",
+   "chapters": "",
+   "type": "单选题",
+   "stem": "________ provides a fast storage that can be accessed directly by CPU.",
+   "options": [
+    {
+     "key": "A",
+     "text": "Wide area networks"
+    },
+    {
+     "key": "B",
+     "text": "Main memory"
+    },
+    {
+     "key": "C",
+     "text": "directories"
+    },
+    {
+     "key": "D",
+     "text": "Internet"
+    },
+    {
+     "key": "E",
+     "text": "interface"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "B",
+   "answer": {
+    "keys": [
+     "B"
+    ],
+    "texts": [
+     "Main memory"
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U610-26",
+   "asg": "U610-III",
+   "asgName": "III. Using the computer terms to complete the sentences. 选择所提供的计算机术语完成句子(10%)",
+   "group": "Review (Unit 6-10)",
+   "chapters": "",
+   "type": "单选题",
+   "stem": "A very simple computer network is called a________.",
+   "options": [
+    {
+     "key": "A",
+     "text": "star network"
+    },
+    {
+     "key": "B",
+     "text": "relational database"
+    },
+    {
+     "key": "C",
+     "text": "random interval"
+    },
+    {
+     "key": "D",
+     "text": "atmosphere"
+    },
+    {
+     "key": "E",
+     "text": "binary digital form"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "A",
+   "answer": {
+    "keys": [
+     "A"
+    ],
+    "texts": [
+     "star network"
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U610-27",
+   "asg": "U610-III",
+   "asgName": "III. Using the computer terms to complete the sentences. 选择所提供的计算机术语完成句子(10%)",
+   "group": "Review (Unit 6-10)",
+   "chapters": "",
+   "type": "单选题",
+   "stem": "Relative to today’s computers and transmission media, data is information converted into__________.",
+   "options": [
+    {
+     "key": "A",
+     "text": "star network"
+    },
+    {
+     "key": "B",
+     "text": "relational database"
+    },
+    {
+     "key": "C",
+     "text": "random interval"
+    },
+    {
+     "key": "D",
+     "text": "atmosphere"
+    },
+    {
+     "key": "E",
+     "text": "binary digital form"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "E",
+   "answer": {
+    "keys": [
+     "E"
+    ],
+    "texts": [
+     "binary digital form"
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U610-28",
+   "asg": "U610-III",
+   "asgName": "III. Using the computer terms to complete the sentences. 选择所提供的计算机术语完成句子(10%)",
+   "group": "Review (Unit 6-10)",
+   "chapters": "",
+   "type": "单选题",
+   "stem": "Instead of using wire or cable, microwave systems can use the ________ as the medium through which to transmit signals.",
+   "options": [
+    {
+     "key": "A",
+     "text": "star network"
+    },
+    {
+     "key": "B",
+     "text": "relational database"
+    },
+    {
+     "key": "C",
+     "text": "random interval"
+    },
+    {
+     "key": "D",
+     "text": "atmosphere"
+    },
+    {
+     "key": "E",
+     "text": "binary digital form"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "D",
+   "answer": {
+    "keys": [
+     "D"
+    ],
+    "texts": [
+     "atmosphere"
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U610-29",
+   "asg": "U610-III",
+   "asgName": "III. Using the computer terms to complete the sentences. 选择所提供的计算机术语完成句子(10%)",
+   "group": "Review (Unit 6-10)",
+   "chapters": "",
+   "type": "单选题",
+   "stem": "A __________ is a set of tables containing data fitted into predefined categories.",
+   "options": [
+    {
+     "key": "A",
+     "text": "star network"
+    },
+    {
+     "key": "B",
+     "text": "relational database"
+    },
+    {
+     "key": "C",
+     "text": "random interval"
+    },
+    {
+     "key": "D",
+     "text": "atmosphere"
+    },
+    {
+     "key": "E",
+     "text": "binary digital form"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "B",
+   "answer": {
+    "keys": [
+     "B"
+    ],
+    "texts": [
+     "relational database"
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U610-30",
+   "asg": "U610-III",
+   "asgName": "III. Using the computer terms to complete the sentences. 选择所提供的计算机术语完成句子(10%)",
+   "group": "Review (Unit 6-10)",
+   "chapters": "",
+   "type": "单选题",
+   "stem": "When a collision occurs the packets are retransmitted after a very small________.",
+   "options": [
+    {
+     "key": "A",
+     "text": "star network"
+    },
+    {
+     "key": "B",
+     "text": "relational database"
+    },
+    {
+     "key": "C",
+     "text": "random interval"
+    },
+    {
+     "key": "D",
+     "text": "atmosphere"
+    },
+    {
+     "key": "E",
+     "text": "binary digital form"
+    }
+   ],
+   "hasAnswer": true,
+   "answerRaw": "C",
+   "answer": {
+    "keys": [
+     "C"
+    ],
+    "texts": [
+     "random interval"
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U610-31",
+   "asg": "U610-IV",
+   "asgName": "IV. Translate the underlined parts into Chinese. （将划线部分译成汉语）(20%)",
+   "group": "Review (Unit 6-10)",
+   "chapters": "",
+   "type": "简答题",
+   "stem": "Main memory is <u>a large array of words or bytes</u> where each word or byte has its own address.",
+   "options": [],
+   "hasAnswer": true,
+   "answerRaw": "字或字节阵列",
+   "answer": {
+    "text": "字或字节阵列"
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U610-32",
+   "asg": "U610-IV",
+   "asgName": "IV. Translate the underlined parts into Chinese. （将划线部分译成汉语）(20%)",
+   "group": "Review (Unit 6-10)",
+   "chapters": "",
+   "type": "简答题",
+   "stem": "An operating system <u>de-allocates the memory</u> when a process no longer needs it or has been terminated.",
+   "options": [],
+   "hasAnswer": true,
+   "answerRaw": "收回内存",
+   "answer": {
+    "text": "收回内存"
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U610-33",
+   "asg": "U610-IV",
+   "asgName": "IV. Translate the underlined parts into Chinese. （将划线部分译成汉语）(20%)",
+   "group": "Review (Unit 6-10)",
+   "chapters": "",
+   "type": "简答题",
+   "stem": "<u>Local area networks</u> (LANs), for example, typically reach across a single home, whereas <u>wide area networks</u> (WANs), reach across cities, states, or even across the world.",
+   "options": [],
+   "hasAnswer": true,
+   "answerRaw": "局域网，广域网",
+   "answer": {
+    "text": "局域网，广域网"
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U610-34",
+   "asg": "U610-IV",
+   "asgName": "IV. Translate the underlined parts into Chinese. （将划线部分译成汉语）(20%)",
+   "group": "Review (Unit 6-10)",
+   "chapters": "",
+   "type": "简答题",
+   "stem": "An <u>Internet Protocol</u> (IP) “Class A” LAN can in theory <u>accommodate</u> more than 16 million devices organized into subnets.……",
+   "options": [],
+   "hasAnswer": true,
+   "answerRaw": "网际/英特网协议，容纳",
+   "answer": {
+    "text": "网际/英特网协议，容纳"
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U610-35",
+   "asg": "U610-IV",
+   "asgName": "IV. Translate the underlined parts into Chinese. （将划线部分译成汉语）(20%)",
+   "group": "Review (Unit 6-10)",
+   "chapters": "",
+   "type": "简答题",
+   "stem": "More than one half of the telephone system now uses <u>microwave transmission</u>.",
+   "options": [],
+   "hasAnswer": true,
+   "answerRaw": "微波传输",
+   "answer": {
+    "text": "微波传输"
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U610-36",
+   "asg": "U610-IV",
+   "asgName": "IV. Translate the underlined parts into Chinese. （将划线部分译成汉语）(20%)",
+   "group": "Review (Unit 6-10)",
+   "chapters": "",
+   "type": "简答题",
+   "stem": "The satellite usually must be placed in a <u>geosynchronous orbit</u>, 22,330 miles above the earth’s surface.",
+   "options": [],
+   "hasAnswer": true,
+   "answerRaw": "同步轨道",
+   "answer": {
+    "text": "同步轨道"
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U610-37",
+   "asg": "U610-IV",
+   "asgName": "IV. Translate the underlined parts into Chinese. （将划线部分译成汉语）(20%)",
+   "group": "Review (Unit 6-10)",
+   "chapters": "",
+   "type": "简答题",
+   "stem": "An alternative to <u>circuit switching</u> is <u>packet switching</u>.",
+   "options": [],
+   "hasAnswer": true,
+   "answerRaw": "电路交换，信息包交换",
+   "answer": {
+    "text": "电路交换，信息包交换"
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U610-38",
+   "asg": "U610-IV",
+   "asgName": "IV. Translate the underlined parts into Chinese. （将划线部分译成汉语）(20%)",
+   "group": "Review (Unit 6-10)",
+   "chapters": "",
+   "type": "简答题",
+   "stem": "Packets that follow the IP specification are called IP datagrams, which have two parts: <u>header information</u> and data.",
+   "options": [],
+   "hasAnswer": true,
+   "answerRaw": "头部信息",
+   "answer": {
+    "text": "头部信息"
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U610-39",
+   "asg": "U610-IV",
+   "asgName": "IV. Translate the underlined parts into Chinese. （将划线部分译成汉语）(20%)",
+   "group": "Review (Unit 6-10)",
+   "chapters": "",
+   "type": "简答题",
+   "stem": "The standard user and application program interface to a relational database is the <u>structured query language</u> (SQL).",
+   "options": [],
+   "hasAnswer": true,
+   "answerRaw": "结构化查询语言",
+   "answer": {
+    "text": "结构化查询语言"
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U610-40",
+   "asg": "U610-IV",
+   "asgName": "IV. Translate the underlined parts into Chinese. （将划线部分译成汉语）(20%)",
+   "group": "Review (Unit 6-10)",
+   "chapters": "",
+   "type": "简答题",
+   "stem": "An object-oriented database management system is a database management system (DBMS) that <u>supports the modeling and creation of data as objects</u>.",
+   "options": [],
+   "hasAnswer": true,
+   "answerRaw": "支持建模及创建数据为对象",
+   "answer": {
+    "text": "支持建模及创建数据为对象"
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U610-41",
+   "asg": "U610-V",
+   "asgName": "V. Translate the underlined parts into English. （把划线部分译成英语）(20%)",
+   "group": "Review (Unit 6-10)",
+   "chapters": "",
+   "type": "简答题",
+   "stem": "操作系统通过各自的驱动程序<u>管理设备通信</u>。",
+   "options": [],
+   "hasAnswer": true,
+   "answerRaw": "manages device communication",
+   "answer": {
+    "text": "manages device communication"
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U610-42",
+   "asg": "U610-V",
+   "asgName": "V. Translate the underlined parts into English. （把划线部分译成英语）(20%)",
+   "group": "Review (Unit 6-10)",
+   "chapters": "",
+   "type": "简答题",
+   "stem": "通过密码和类似的其他技术，防止对程序和数据进行<u>未经授权的访问</u>。",
+   "options": [],
+   "hasAnswer": true,
+   "answerRaw": "unauthorized access",
+   "answer": {
+    "text": "unauthorized access"
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U610-43",
+   "asg": "U610-V",
+   "asgName": "V. Translate the underlined parts into English. （把划线部分译成英语）(20%)",
+   "group": "Review (Unit 6-10)",
+   "chapters": "",
+   "type": "简答题",
+   "stem": "广域网跨越一个大的<u>地理区域</u>，如州、省或国家。",
+   "options": [],
+   "hasAnswer": true,
+   "answerRaw": "geographic area",
+   "answer": {
+    "text": "geographic area"
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U610-44",
+   "asg": "U610-V",
+   "asgName": "V. Translate the underlined parts into English. （把划线部分译成英语）(20%)",
+   "group": "Review (Unit 6-10)",
+   "chapters": "",
+   "type": "简答题",
+   "stem": "互联网技术还支持许多私有<u>企业内部网</u>和<u>私有家庭局域网</u>。",
+   "options": [],
+   "hasAnswer": true,
+   "answerRaw": "private corporate intranets private home LANs",
+   "answer": {
+    "text": "private corporate intranets private home LANs"
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U610-45",
+   "asg": "U610-V",
+   "asgName": "V. Translate the underlined parts into English. （把划线部分译成英语）(20%)",
+   "group": "Review (Unit 6-10)",
+   "chapters": "",
+   "type": "简答题",
+   "stem": "卫星是利用<u>太阳能驱动的电设备</u>，其内有一百个转发机用于接收、放大和转发信号。",
+   "options": [],
+   "hasAnswer": true,
+   "answerRaw": "solar-powered electronic device",
+   "answer": {
+    "text": "solar-powered electronic device"
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U610-46",
+   "asg": "U610-V",
+   "asgName": "V. Translate the underlined parts into English. （把划线部分译成英语）(20%)",
+   "group": "Review (Unit 6-10)",
+   "chapters": "",
+   "type": "简答题",
+   "stem": "数据通信线路有两种不同类型配置的连接方式：<u>点到点和多站</u>。",
+   "options": [],
+   "hasAnswer": true,
+   "answerRaw": "point-to-point and multidrop",
+   "answer": {
+    "text": "point-to-point and multidrop"
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U610-47",
+   "asg": "U610-V",
+   "asgName": "V. Translate the underlined parts into English. （把划线部分译成英语）(20%)",
+   "group": "Review (Unit 6-10)",
+   "chapters": "",
+   "type": "简答题",
+   "stem": "如果没有计算机网络，<u>因特网商务</u>将不复存在。",
+   "options": [],
+   "hasAnswer": true,
+   "answerRaw": "Internet business",
+   "answer": {
+    "text": "Internet business"
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U610-48",
+   "asg": "U610-V",
+   "asgName": "V. Translate the underlined parts into English. （把划线部分译成英语）(20%)",
+   "group": "Review (Unit 6-10)",
+   "chapters": "",
+   "type": "简答题",
+   "stem": "为了在不同类型网络中传送，信息包<u>被封装成帧</u>。",
+   "options": [],
+   "hasAnswer": true,
+   "answerRaw": "encapsulated into frames",
+   "answer": {
+    "text": "encapsulated into frames"
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U610-49",
+   "asg": "U610-V",
+   "asgName": "V. Translate the underlined parts into English. （把划线部分译成英语）(20%)",
+   "group": "Review (Unit 6-10)",
+   "chapters": "",
+   "type": "简答题",
+   "stem": "在通信中，数据有时也意味着<u>数字编码信息</u>，以便与像传统电话语音呼叫这样的<u>模拟编码信息</u>相区别。",
+   "options": [],
+   "hasAnswer": true,
+   "answerRaw": "digital-encoded information，analog-encoded information",
+   "answer": {
+    "text": "digital-encoded information，analog-encoded information"
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U610-50",
+   "asg": "U610-V",
+   "asgName": "V. Translate the underlined parts into English. （把划线部分译成英语）(20%)",
+   "group": "Review (Unit 6-10)",
+   "chapters": "",
+   "type": "简答题",
+   "stem": "<u>分布式数据库</u>可以在网络中的不同结点分置或复制。",
+   "options": [],
+   "hasAnswer": true,
+   "answerRaw": "distributed database",
+   "answer": {
+    "text": "distributed database"
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U610-51",
+   "asg": "U610-VI",
+   "asgName": "VI. Complete the full name of the following abbreviations and put them into Chinese.（将缩略语的英语全程补充完整并译成汉语）(20%)",
+   "group": "Review (Unit 6-10)",
+   "chapters": "",
+   "type": "填空题",
+   "stem": "OS Operating ____________.",
+   "options": [],
+   "hasAnswer": true,
+   "answerRaw": "(1) system\n(2) 操作系统",
+   "answer": {
+    "blanks": [
+     {
+      "no": 1,
+      "alts": [
+       "system"
+      ]
+     },
+     {
+      "no": 2,
+      "alts": [
+       "操作系统"
+      ]
+     }
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U610-52",
+   "asg": "U610-VI",
+   "asgName": "VI. Complete the full name of the following abbreviations and put them into Chinese.（将缩略语的英语全程补充完整并译成汉语）(20%)",
+   "group": "Review (Unit 6-10)",
+   "chapters": "",
+   "type": "填空题",
+   "stem": "HTTP ______________________ Protoco",
+   "options": [],
+   "hasAnswer": true,
+   "answerRaw": "(1) Hypertext Transfer\n(2) 超文本传输协议",
+   "answer": {
+    "blanks": [
+     {
+      "no": 1,
+      "alts": [
+       "Hypertext Transfer"
+      ]
+     },
+     {
+      "no": 2,
+      "alts": [
+       "超文本传输协议"
+      ]
+     }
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U610-53",
+   "asg": "U610-VI",
+   "asgName": "VI. Complete the full name of the following abbreviations and put them into Chinese.（将缩略语的英语全程补充完整并译成汉语）(20%)",
+   "group": "Review (Unit 6-10)",
+   "chapters": "",
+   "type": "填空题",
+   "stem": "WANs wide area_____________",
+   "options": [],
+   "hasAnswer": true,
+   "answerRaw": "(1) networks\n(2) 广域网",
+   "answer": {
+    "blanks": [
+     {
+      "no": 1,
+      "alts": [
+       "networks"
+      ]
+     },
+     {
+      "no": 2,
+      "alts": [
+       "广域网"
+      ]
+     }
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U610-54",
+   "asg": "U610-VI",
+   "asgName": "VI. Complete the full name of the following abbreviations and put them into Chinese.（将缩略语的英语全程补充完整并译成汉语）(20%)",
+   "group": "Review (Unit 6-10)",
+   "chapters": "",
+   "type": "填空题",
+   "stem": "Wi-Fi ______________ Fidelity",
+   "options": [],
+   "hasAnswer": true,
+   "answerRaw": "(1) Wireless\n(2) 无线网络保真标准",
+   "answer": {
+    "blanks": [
+     {
+      "no": 1,
+      "alts": [
+       "Wireless"
+      ]
+     },
+     {
+      "no": 2,
+      "alts": [
+       "无线网络保真标准"
+      ]
+     }
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U610-55",
+   "asg": "U610-VI",
+   "asgName": "VI. Complete the full name of the following abbreviations and put them into Chinese.（将缩略语的英语全程补充完整并译成汉语）(20%)",
+   "group": "Review (Unit 6-10)",
+   "chapters": "",
+   "type": "填空题",
+   "stem": "WWW World Wide _____________.",
+   "options": [],
+   "hasAnswer": true,
+   "answerRaw": "(1) Web\n(2) 万维网",
+   "answer": {
+    "blanks": [
+     {
+      "no": 1,
+      "alts": [
+       "Web"
+      ]
+     },
+     {
+      "no": 2,
+      "alts": [
+       "万维网"
+      ]
+     }
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U610-56",
+   "asg": "U610-VI",
+   "asgName": "VI. Complete the full name of the following abbreviations and put them into Chinese.（将缩略语的英语全程补充完整并译成汉语）(20%)",
+   "group": "Review (Unit 6-10)",
+   "chapters": "",
+   "type": "填空题",
+   "stem": "LANs ________________ networks",
+   "options": [],
+   "hasAnswer": true,
+   "answerRaw": "(1) local area\n(2) 本地网，局域网",
+   "answer": {
+    "blanks": [
+     {
+      "no": 1,
+      "alts": [
+       "local area"
+      ]
+     },
+     {
+      "no": 2,
+      "alts": [
+       "本地网，局域网"
+      ]
+     }
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U610-57",
+   "asg": "U610-VI",
+   "asgName": "VI. Complete the full name of the following abbreviations and put them into Chinese.（将缩略语的英语全程补充完整并译成汉语）(20%)",
+   "group": "Review (Unit 6-10)",
+   "chapters": "",
+   "type": "填空题",
+   "stem": "TCP/IP ____________Control Protocol/__________ Protocol",
+   "options": [],
+   "hasAnswer": true,
+   "answerRaw": "(1) Transmission\n(2) Internet\n(3) 传输控制协议/因特网协议",
+   "answer": {
+    "blanks": [
+     {
+      "no": 1,
+      "alts": [
+       "Transmission"
+      ]
+     },
+     {
+      "no": 2,
+      "alts": [
+       "Internet"
+      ]
+     },
+     {
+      "no": 3,
+      "alts": [
+       "传输控制协议/因特网协议"
+      ]
+     }
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U610-58",
+   "asg": "U610-VI",
+   "asgName": "VI. Complete the full name of the following abbreviations and put them into Chinese.（将缩略语的英语全程补充完整并译成汉语）(20%)",
+   "group": "Review (Unit 6-10)",
+   "chapters": "",
+   "type": "填空题",
+   "stem": "CICS ______________________ Control System",
+   "options": [],
+   "hasAnswer": true,
+   "answerRaw": "(1) Customer Information\n(2) 客户信息控制系统",
+   "answer": {
+    "blanks": [
+     {
+      "no": 1,
+      "alts": [
+       "Customer Information"
+      ]
+     },
+     {
+      "no": 2,
+      "alts": [
+       "客户信息控制系统"
+      ]
+     }
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U610-59",
+   "asg": "U610-VI",
+   "asgName": "VI. Complete the full name of the following abbreviations and put them into Chinese.（将缩略语的英语全程补充完整并译成汉语）(20%)",
+   "group": "Review (Unit 6-10)",
+   "chapters": "",
+   "type": "填空题",
+   "stem": "IMS _______________________System",
+   "options": [],
+   "hasAnswer": true,
+   "answerRaw": "(1) Information Management\n(2) 信息管理系统",
+   "answer": {
+    "blanks": [
+     {
+      "no": 1,
+      "alts": [
+       "Information Management"
+      ]
+     },
+     {
+      "no": 2,
+      "alts": [
+       "信息管理系统"
+      ]
+     }
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U610-60",
+   "asg": "U610-VI",
+   "asgName": "VI. Complete the full name of the following abbreviations and put them into Chinese.（将缩略语的英语全程补充完整并译成汉语）(20%)",
+   "group": "Review (Unit 6-10)",
+   "chapters": "",
+   "type": "填空题",
+   "stem": "SQL __________ Query Language",
+   "options": [],
+   "hasAnswer": true,
+   "answerRaw": "(1) Structured\n(2) 结构化查询语言",
+   "answer": {
+    "blanks": [
+     {
+      "no": 1,
+      "alts": [
+       "Structured"
+      ]
+     },
+     {
+      "no": 2,
+      "alts": [
+       "结构化查询语言"
+      ]
+     }
+    ]
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U610-61",
+   "asg": "U610-VII",
+   "asgName": "VII. Put the underlines parts in the passage into Chinese (10%)",
+   "group": "Review (Unit 6-10)",
+   "chapters": "",
+   "type": "简答题",
+   "stem": "HTML(HyperText Markup Language) is the most basic building block of the Web.",
+   "options": [],
+   "hasAnswer": true,
+   "answerRaw": "HTML（超文本标记语言）是Web最基本的构建块。",
+   "answer": {
+    "text": "HTML（超文本标记语言）是Web最基本的构建块。"
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U610-62",
+   "asg": "U610-VII",
+   "asgName": "VII. Put the underlines parts in the passage into Chinese (10%)",
+   "group": "Review (Unit 6-10)",
+   "chapters": "",
+   "type": "简答题",
+   "stem": "a web page's appearance/presentation (CSS) or functionality/behavior",
+   "options": [],
+   "hasAnswer": true,
+   "answerRaw": "网页的外观/表示（CSS）或功能/行为（JavaScript）。",
+   "answer": {
+    "text": "网页的外观/表示（CSS）或功能/行为（JavaScript）。"
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U610-63",
+   "asg": "U610-VII",
+   "asgName": "VII. Put the underlines parts in the passage into Chinese (10%)",
+   "group": "Review (Unit 6-10)",
+   "chapters": "",
+   "type": "简答题",
+   "stem": "\"Hypertext\" refers to links that connect web pages to one another, either within a single website or between websites.",
+   "options": [],
+   "hasAnswer": true,
+   "answerRaw": "“超文本”是指在单个网站内或网站之间将网页彼此连接的链接。",
+   "answer": {
+    "text": "“超文本”是指在单个网站内或网站之间将网页彼此连接的链接。"
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  },
+  {
+   "id": "U610-64",
+   "asg": "U610-VII",
+   "asgName": "VII. Put the underlines parts in the passage into Chinese (10%)",
+   "group": "Review (Unit 6-10)",
+   "chapters": "",
+   "type": "简答题",
+   "stem": "By uploading content to the Internet and linking it to pages created by other people, you become an active participant in the World Wide Web.",
+   "options": [],
+   "hasAnswer": true,
+   "answerRaw": "通过将内容上传到Internet并将其链接到其他人创建的页面，您将成为万维网的积极参与者。",
+   "answer": {
+    "text": "通过将内容上传到Internet并将其链接到其他人创建的页面，您将成为万维网的积极参与者。"
+   },
+   "myAnswerRaw": "",
+   "analysis": "",
+   "kp": []
+  }
+ ]
+}
