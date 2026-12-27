@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "id": "cn",
+  "title": "计算机网络原理 · 期末刷题",
+  "shortName": "计网",
+  "logo": "CN",
+  "storageKey": "quiz_state_cn_v1",
+  "theme": {
+    "accent": "#6d28d9",
+    "accent2": "#5b21b6",
+    "accentDark": "#a78bfa",
+    "accent2Dark": "#c4b5fd"
+  },
+  "description": "题库整理自课程作业与期末资料，共 {total} 题：{answered} 题带参考答案（含学习通官方答案 69 题、资料自带答案 190 题、AI 补充待核对 3 题）。",
+  "labels": {
+    "group": "章节组",
+    "assignment": "作业/资料",
+    "pendingHint": "含待批改 / 暂无参考答案的题"
+  },
+  "tips": {
+    "title": "题库说明与提醒",
+    "subtitle": "计算机网络原理",
+    "items": [
+      "共收录 11 份作业/资料（第1–5章与期中/综合练习），后续新章节资料可继续按模板追加。",
+      "CN-CH3-Q11～Q13 共 3 题原课件未给答案，当前参考答案为 AI 补充，复习时请重点核对。",
+      "CN-EX2-Q23 原资料配图缺失，题干已注明；部分不同资料间的同题按原貌保留。"
+    ]
+  },
+  "types": {
+    "order": ["单选题", "多选题", "判断题", "填空题", "简答题", "算法设计题", "论述题"],
+    "subjective": ["简答题", "算法设计题", "论述题"],
+    "classes": {
+      "单选题": "b-single",
+      "多选题": "b-multi",
+      "判断题": "b-judge",
+      "填空题": "b-fill",
+      "简答题": "b-short",
+      "算法设计题": "b-algo",
+      "论述题": "b-essay"
+    }
+  },
+  "mock": {
+    "enabled": true,
+    "minutes": 90,
+    "recentAvoidCount": 2,
+    "recentWeight": 0.25,
+    "historyLimit": 50,
+    "setupHistoryLimit": 8,
+    "statsHistoryLimit": 10,
+    "sections": [
+      {
+        "id": "single",
+        "label": "单选题（自动判分）",
+        "match": { "types": ["单选题"] },
+        "mode": "auto",
+        "count": 20,
+        "points": 2
+      },
+      {
+        "id": "multi",
+        "label": "多选题（自动判分）",
+        "match": { "types": ["多选题"] },
+        "mode": "auto",
+        "count": 5,
+        "points": 2
+      },
+      {
+        "id": "judge",
+        "label": "判断题（自动判分）",
+        "match": { "types": ["判断题"] },
+        "mode": "auto",
+        "count": 5,
+        "points": 2
+      },
+      {
+        "id": "subj",
+        "label": "简答题（交卷后自评）",
+        "match": { "subjective": true },
+        "mode": "self",
+        "count": 4,
+        "points": 10,
+        "passScore": 6
+      }
+    ]
+  }
+}

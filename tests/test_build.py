@@ -33,6 +33,17 @@ class TestBuildAndValidator(unittest.TestCase):
         self.assertEqual(errors, [])
         self.assertEqual(report["total"], 6)
 
+    def test_cn_bank_integrity_and_images(self):
+        bundle = build.load_bank_bundle(ROOT / "banks" / "cn")
+        errors, _, report = build.validate_bank(bundle)
+        self.assertEqual(errors, [], f"CN bank errors: {errors}")
+        self.assertEqual(report["total"], 262)
+        self.assertEqual(report["answered"], 262)
+        self.assertEqual(report["pending"], 0)
+        self.assertEqual(report["groups"], 6)
+        self.assertEqual(report["assignments"], 11)
+        self.assertEqual(report["images"], 7)
+
     def test_validator_rejects_bad_banks(self):
         base = {
             "config": {"id": "bad id!", "title": "Bad"},
@@ -203,6 +214,35 @@ class TestBuildAndValidator(unittest.TestCase):
             self.assertEqual(q3["options"], [{"key": "A", "text": "对"}, {"key": "B", "text": "错"}])
             self.assertEqual(q3["answer"], {"value": "对"})
             self.assertEqual(q4["answer"], {"blanks": [{"no": 1, "alts": ["3", "三"]}]})
+
+    def test_md_to_bank_front_matter_ai_supplied_answers(self):
+        with tempfile.TemporaryDirectory() as td:
+            md = Path(td) / "ai.md"
+            md.write_text(
+                "---\n"
+                "questions_total: 2\n"
+                "questions_with_answer: 2\n"
+                "questions_with_verified_answer: 1\n"
+                "questions_with_ai_supplied_answer: 1\n"
+                "questions_pending_grading: 0\n"
+                "---\n\n"
+                "## 第一章\n\n"
+                "#### T-01 · 判断题\n\n"
+                "**题干**\n\n"
+                "题1。\n\n"
+                "**正确答案**\n\n"
+                "对\n\n"
+                "#### T-02 · 简答题\n\n"
+                "**题干**\n\n"
+                "题2。\n\n"
+                "**正确答案**\n\n"
+                "AI 补充参考答案。\n",
+                encoding="utf-8",
+            )
+            _, _, report, errors = md_to_bank.parse(md)
+            self.assertEqual(errors, [])
+            self.assertEqual(report["total"], 2)
+            self.assertEqual(report["answered"], 2)
 
 
 if __name__ == "__main__":

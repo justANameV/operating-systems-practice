@@ -365,8 +365,16 @@ def parse(
     total_expected = fm_int("questions_total")
     if total_expected is not None and len(result) != total_expected:
         errors.append(f"总题数 {len(result)} != 源文件声明 {total_expected}")
+    all_ans_expected = fm_int("questions_with_answer")
     verified_expected = fm_int("questions_with_verified_answer", "questions_with_official_answer")
-    if verified_expected is not None and answered != verified_expected:
+    ai_expected = fm_int("questions_with_ai_supplied_answer")
+    if all_ans_expected is not None:
+        if answered != all_ans_expected:
+            errors.append(f"有答案题数 {answered} != 源文件声明 {all_ans_expected}")
+    elif verified_expected is not None and ai_expected is not None:
+        if answered != verified_expected + ai_expected:
+            errors.append(f"有答案题数 {answered} != 源文件声明 {verified_expected}+{ai_expected}")
+    elif verified_expected is not None and answered != verified_expected:
         errors.append(f"有答案题数 {answered} != 源文件声明 {verified_expected}")
     pending_expected = fm_int("questions_pending_grading")
     if pending_expected is not None and pending != pending_expected:
@@ -406,7 +414,16 @@ def parse(
         "assignments": {a["id"]: sum(1 for q in result if q["asg"] == a["id"]) for a in used_assignments},
         "pendingIds": [q["id"] for q in result if not q["hasAnswer"]][:20],
         "warnings": warnings,
-        "frontMatter": {k: fm.get(k) for k in ("questions_total", "questions_with_verified_answer", "questions_pending_grading")},
+        "frontMatter": {
+            k: fm.get(k)
+            for k in (
+                "questions_total",
+                "questions_with_answer",
+                "questions_with_verified_answer",
+                "questions_with_ai_supplied_answer",
+                "questions_pending_grading",
+            )
+        },
     }
 
     data = {
